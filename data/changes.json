@@ -1,5 +1,103 @@
 [
   {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 1,
+    "app": "Salesforce",
+    "kind": "servers",
+    "message": "registry servers 20 → 19 (-1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 34 → 36 (+2)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 23,
+    "app": "Zoho Cliq",
+    "kind": "servers",
+    "message": "registry servers 5 → 7 (+2)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 17 → 16 (-1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 32,
+    "app": "Meta Ads",
+    "kind": "servers",
+    "message": "registry servers 18 → 15 (-3)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 28 → 25 (-3)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 27 → 26 (-1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 42,
+    "app": "WooCommerce",
+    "kind": "servers",
+    "message": "registry servers 10 → 12 (+2)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 44,
+    "app": "Salesforce Commerce Cloud",
+    "kind": "servers",
+    "message": "registry servers 20 → 19 (-1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 18,353 → 18,427 (+74)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 67,
+    "app": "Snowflake",
+    "kind": "servers",
+    "message": "registry servers 9 → 10 (+1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 68,
+    "app": "MongoDB Atlas",
+    "kind": "servers",
+    "message": "registry servers 12 → 13 (+1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 80,
+    "app": "Harvest",
+    "kind": "servers",
+    "message": "registry servers 2 → 1 (-1)"
+  },
+  {
+    "ts": "2026-11-29T20:38:42Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 17 → 18 (+1)"
+  },
+  {
     "ts": "2026-11-29T07:37:37Z",
     "app_id": 55,
     "app": "Apify",
@@ -1300,103 +1398,5 @@
     "app": "Apify",
     "kind": "stars",
     "message": "repo ★ 16,709 → 16,773 (+64)"
-  },
-  {
-    "ts": "2026-11-18T07:38:07Z",
-    "app_id": 67,
-    "app": "Snowflake",
-    "kind": "tools",
-    "message": "live tools 31 → 0"
-  },
-  {
-    "ts": "2026-11-18T07:38:07Z",
-    "app_id": 70,
-    "app": "Sentry",
-    "kind": "servers",
-    "message": "registry servers 5 → 3 (-2)"
-  },
-  {
-    "ts": "2026-11-18T07:38:07Z",
-    "app_id": 75,
-    "app": "Asana",
-    "kind": "tools",
-    "message": "live tools 50 → 0"
-  },
-  {
-    "ts": "2026-11-18T07:38:07Z",
-    "app_id": 82,
-    "app": "Plaid",
-    "kind": "tools",
-    "message": "live tools 47 → 0"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 2,
-    "app": "HubSpot",
-    "kind": "servers",
-    "message": "registry servers 10 → 11 (+1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 17,
-    "app": "Plain",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 12 → 13 (+1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 32,
-    "app": "Meta Ads",
-    "kind": "servers",
-    "message": "registry servers 12 → 13 (+1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 17 → 18 (+1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 23 → 24 (+1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 52,
-    "app": "SE Ranking",
-    "kind": "servers",
-    "message": "registry servers 8 → 7 (-1)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 16,601 → 16,709 (+108)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 74,
-    "app": "Jira",
-    "kind": "stars",
-    "message": "repo ★ 1,168 → 1,173 (+5)"
-  },
-  {
-    "ts": "2026-11-17T21:01:05Z",
-    "app_id": 76,
-    "app": "Monday.com",
-    "kind": "servers",
-    "message": "registry servers 5 → 6 (+1)"
   }
 ]
