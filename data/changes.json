@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-11-30T08:35:53Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 18,427 → 18,500 (+73)"
+  },
+  {
     "ts": "2026-11-29T20:38:42Z",
     "app_id": 1,
     "app": "Salesforce",
@@ -1391,12 +1398,5 @@
     "app": "SendGrid",
     "kind": "tools",
     "message": "live tools 47 → 0"
-  },
-  {
-    "ts": "2026-11-18T07:38:07Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 16,709 → 16,773 (+64)"
   }
 ]
