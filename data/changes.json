@@ -1,5 +1,68 @@
 [
   {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 17,
+    "app": "Plain",
+    "kind": "servers",
+    "message": "registry servers 6 → 5 (-1)"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 25 → 27 (+2)"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 42,
+    "app": "WooCommerce",
+    "kind": "servers",
+    "message": "registry servers 13 → 14 (+1)"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 51,
+    "app": "DataForSEO",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 18,839 → 19,041 (+202)"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 71,
+    "app": "Notion",
+    "kind": "servers",
+    "message": "registry servers 14 → 13 (-1)"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 79,
+    "app": "Smartsheet",
+    "kind": "tools",
+    "message": "live tools 3 → 0"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 92,
+    "app": "Otter AI",
+    "kind": "tools",
+    "message": "live tools 32 → 38"
+  },
+  {
+    "ts": "2026-12-03T07:38:20Z",
+    "app_id": 99,
+    "app": "YouTube Transcript",
+    "kind": "servers",
+    "message": "registry servers 35 → 33 (-2)"
+  },
+  {
     "ts": "2026-12-02T02:49:38Z",
     "app_id": 9,
     "app": "Copper",
@@ -1335,68 +1398,5 @@
     "app": "Threads (Meta)",
     "kind": "servers",
     "message": "registry servers 19 → 24 (+5)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 24 → 28 (+4)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "tools",
-    "message": "live tools 0 → 4"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 49,
-    "app": "Amazon Selling Partner",
-    "kind": "servers",
-    "message": "registry servers 6 → 8 (+2)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 49,
-    "app": "Amazon Selling Partner",
-    "kind": "tools",
-    "message": "live tools 0 → 4"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,084 → 17,164 (+80)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 56,
-    "app": "Firecrawl",
-    "kind": "servers",
-    "message": "registry servers 4 → 5 (+1)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 61,
-    "app": "GitHub",
-    "kind": "servers",
-    "message": "registry servers 16 → 18 (+2)"
   }
 ]
