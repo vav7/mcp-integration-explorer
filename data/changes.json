@@ -1,5 +1,152 @@
 [
   {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 38 → 39 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 14,
+    "app": "Front",
+    "kind": "servers",
+    "message": "registry servers 5 → 4 (-1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 19,
+    "app": "Gorgias",
+    "kind": "servers",
+    "message": "registry servers 1 → 2 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 16 → 17 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 30,
+    "app": "Vonage",
+    "kind": "servers",
+    "message": "registry servers 1 → 2 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 33,
+    "app": "LinkedIn Ads",
+    "kind": "servers",
+    "message": "registry servers 28 → 29 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 38,
+    "app": "Pinterest",
+    "kind": "servers",
+    "message": "registry servers 21 → 22 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 27 → 30 (+3)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 40,
+    "app": "SendGrid",
+    "kind": "servers",
+    "message": "registry servers 6 → 7 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 43,
+    "app": "BigCommerce",
+    "kind": "servers",
+    "message": "registry servers 1 → 2 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 19,041 → 19,200 (+159)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 59,
+    "app": "Waterfall.io",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 60,
+    "app": "Clay",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 60,
+    "app": "Clay",
+    "kind": "tools",
+    "message": "live tools 0 → 48"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 67,
+    "app": "Snowflake",
+    "kind": "tools",
+    "message": "live tools 31 → 0"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 68,
+    "app": "MongoDB Atlas",
+    "kind": "servers",
+    "message": "registry servers 13 → 12 (-1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 69,
+    "app": "Datadog",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 78,
+    "app": "Coda",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "stars",
+    "message": "repo ★ 2,108 → 2,114 (+6)"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 92,
+    "app": "Otter AI",
+    "kind": "tools",
+    "message": "live tools 38 → 39"
+  },
+  {
+    "ts": "2026-12-04T08:00:53Z",
+    "app_id": 94,
+    "app": "Consensus",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
     "ts": "2026-12-03T07:38:20Z",
     "app_id": 17,
     "app": "Plain",
@@ -1251,152 +1398,5 @@
     "app": "Telegram",
     "kind": "servers",
     "message": "registry servers 15 → 16 (+1)"
-  },
-  {
-    "ts": "2026-11-22T06:59:02Z",
-    "app_id": 38,
-    "app": "Pinterest",
-    "kind": "servers",
-    "message": "registry servers 19 → 20 (+1)"
-  },
-  {
-    "ts": "2026-11-22T06:59:02Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,284 → 17,342 (+58)"
-  },
-  {
-    "ts": "2026-11-21T19:23:42Z",
-    "app_id": 31,
-    "app": "Google Ads",
-    "kind": "servers",
-    "message": "registry servers 32 → 33 (+1)"
-  },
-  {
-    "ts": "2026-11-21T19:23:42Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,208 → 17,284 (+76)"
-  },
-  {
-    "ts": "2026-11-21T19:23:42Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "servers",
-    "message": "registry servers 4 → 3 (-1)"
-  },
-  {
-    "ts": "2026-11-21T19:23:42Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 36 → 35 (-1)"
-  },
-  {
-    "ts": "2026-11-21T07:18:37Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,164 → 17,208 (+44)"
-  },
-  {
-    "ts": "2026-11-21T07:18:37Z",
-    "app_id": 77,
-    "app": "ClickUp",
-    "kind": "servers",
-    "message": "registry servers 10 → 11 (+1)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 20 → 21 (+1)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "stars",
-    "message": "repo ★ 152 → 2 (-150)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "servers",
-    "message": "registry servers 13 → 15 (+2)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "tools",
-    "message": "live tools 0 → 4"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 13 → 15 (+2)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "tools",
-    "message": "live tools 0 → 4"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 31,
-    "app": "Google Ads",
-    "kind": "servers",
-    "message": "registry servers 26 → 32 (+6)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 32,
-    "app": "Meta Ads",
-    "kind": "servers",
-    "message": "registry servers 13 → 15 (+2)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "servers",
-    "message": "registry servers 24 → 28 (+4)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "tools",
-    "message": "live tools 0 → 4"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 38,
-    "app": "Pinterest",
-    "kind": "servers",
-    "message": "registry servers 15 → 19 (+4)"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 38,
-    "app": "Pinterest",
-    "kind": "tools",
-    "message": "live tools 0 → 4"
-  },
-  {
-    "ts": "2026-11-20T20:28:44Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 19 → 24 (+5)"
   }
 ]
