@@ -1,5 +1,68 @@
 [
   {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 11,
+    "app": "Zendesk",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 12,
+    "app": "Intercom",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 22,
+    "app": "Twilio",
+    "kind": "servers",
+    "message": "registry servers 5 → 6 (+1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 32,
+    "app": "Meta Ads",
+    "kind": "servers",
+    "message": "registry servers 15 → 14 (-1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 31 → 30 (-1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 19,338 → 19,406 (+68)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 61,
+    "app": "GitHub",
+    "kind": "servers",
+    "message": "registry servers 21 → 22 (+1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 71,
+    "app": "Notion",
+    "kind": "servers",
+    "message": "registry servers 12 → 11 (-1)"
+  },
+  {
+    "ts": "2026-12-05T20:37:30Z",
+    "app_id": 76,
+    "app": "Monday.com",
+    "kind": "tools",
+    "message": "live tools 3 → 5"
+  },
+  {
     "ts": "2026-12-05T07:57:46Z",
     "app_id": 18,
     "app": "Help Scout",
@@ -1335,68 +1398,5 @@
     "app": "Apify",
     "kind": "stars",
     "message": "repo ★ 17,487 → 17,603 (+116)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 74,
-    "app": "Jira",
-    "kind": "servers",
-    "message": "registry servers 12 → 13 (+1)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "servers",
-    "message": "registry servers 3 → 7 (+4)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 98,
-    "app": "Mermaid CLI",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-11-23T07:48:21Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 16 → 15 (-1)"
-  },
-  {
-    "ts": "2026-11-23T07:48:21Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 29 → 28 (-1)"
-  },
-  {
-    "ts": "2026-11-23T07:48:21Z",
-    "app_id": 45,
-    "app": "Magento (Adobe Commerce)",
-    "kind": "servers",
-    "message": "registry servers 17 → 16 (-1)"
-  },
-  {
-    "ts": "2026-11-23T07:48:21Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,422 → 17,487 (+65)"
-  },
-  {
-    "ts": "2026-11-23T07:48:21Z",
-    "app_id": 56,
-    "app": "Firecrawl",
-    "kind": "servers",
-    "message": "registry servers 5 → 4 (-1)"
   }
 ]
