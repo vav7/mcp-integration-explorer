@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-06T07:43:54Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 30 → 29 (-1)"
+  },
+  {
+    "ts": "2026-12-06T07:43:54Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 19,406 → 19,455 (+49)"
+  },
+  {
+    "ts": "2026-12-06T07:43:54Z",
+    "app_id": 82,
+    "app": "Plaid",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-06T07:43:54Z",
+    "app_id": 92,
+    "app": "Otter AI",
+    "kind": "tools",
+    "message": "live tools 39 → 45"
+  },
+  {
     "ts": "2026-12-05T20:37:30Z",
     "app_id": 11,
     "app": "Zendesk",
@@ -1370,33 +1398,5 @@
     "app": "Meta Ads",
     "kind": "servers",
     "message": "registry servers 16 → 17 (+1)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "servers",
-    "message": "registry servers 27 → 28 (+1)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 25 → 26 (+1)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 28 → 29 (+1)"
-  },
-  {
-    "ts": "2026-11-23T23:59:28Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,487 → 17,603 (+116)"
   }
 ]
