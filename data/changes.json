@@ -1,5 +1,61 @@
 [
   {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 19 → 18 (-1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 32,
+    "app": "Meta Ads",
+    "kind": "servers",
+    "message": "registry servers 14 → 13 (-1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 29 → 28 (-1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 42,
+    "app": "WooCommerce",
+    "kind": "servers",
+    "message": "registry servers 16 → 17 (+1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 43,
+    "app": "BigCommerce",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 45,
+    "app": "Magento (Adobe Commerce)",
+    "kind": "servers",
+    "message": "registry servers 16 → 17 (+1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 46,
+    "app": "Squarespace",
+    "kind": "servers",
+    "message": "registry servers 1 → 2 (+1)"
+  },
+  {
+    "ts": "2026-12-08T02:12:25Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 19,592 → 19,723 (+131)"
+  },
+  {
     "ts": "2026-12-07T08:25:56Z",
     "app_id": 7,
     "app": "Zoho CRM",
@@ -1342,61 +1398,5 @@
     "app": "Front",
     "kind": "servers",
     "message": "registry servers 6 → 5 (-1)"
-  },
-  {
-    "ts": "2026-11-25T21:47:12Z",
-    "app_id": 23,
-    "app": "Zoho Cliq",
-    "kind": "servers",
-    "message": "registry servers 4 → 5 (+1)"
-  },
-  {
-    "ts": "2026-11-25T21:47:12Z",
-    "app_id": 31,
-    "app": "Google Ads",
-    "kind": "servers",
-    "message": "registry servers 33 → 34 (+1)"
-  },
-  {
-    "ts": "2026-11-25T21:47:12Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,793 → 17,888 (+95)"
-  },
-  {
-    "ts": "2026-11-25T08:44:55Z",
-    "app_id": 21,
-    "app": "Slack",
-    "kind": "servers",
-    "message": "registry servers 12 → 13 (+1)"
-  },
-  {
-    "ts": "2026-11-25T08:44:55Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 8 → 9 (+1)"
-  },
-  {
-    "ts": "2026-11-25T08:44:55Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,736 → 17,793 (+57)"
-  },
-  {
-    "ts": "2026-11-24T22:32:31Z",
-    "app_id": 7,
-    "app": "Zoho CRM",
-    "kind": "servers",
-    "message": "registry servers 33 → 34 (+1)"
-  },
-  {
-    "ts": "2026-11-24T22:32:31Z",
-    "app_id": 31,
-    "app": "Google Ads",
-    "kind": "servers",
-    "message": "registry servers 34 → 33 (-1)"
   }
 ]
