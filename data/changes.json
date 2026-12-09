@@ -1,5 +1,131 @@
 [
   {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 5,
+    "app": "Twenty",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 11,
+    "app": "Zendesk",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 12,
+    "app": "Intercom",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 14,
+    "app": "Front",
+    "kind": "servers",
+    "message": "registry servers 5 → 6 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 15,
+    "app": "Pylon",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 17,
+    "app": "Plain",
+    "kind": "servers",
+    "message": "registry servers 5 → 6 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 18 → 20 (+2)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 19,
+    "app": "Gorgias",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 20,
+    "app": "Gladly",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 21,
+    "app": "Slack",
+    "kind": "servers",
+    "message": "registry servers 15 → 13 (-2)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 19,854 → 19,982 (+128)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 38 → 39"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 60,
+    "app": "Clay",
+    "kind": "tools",
+    "message": "live tools 51 → 52"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 65,
+    "app": "Supabase",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 97,
+    "app": "higgsfield",
+    "kind": "status",
+    "message": "MCP status none → community"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 97,
+    "app": "higgsfield",
+    "kind": "servers",
+    "message": "registry servers 0 → 1 (+1)"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 97,
+    "app": "higgsfield",
+    "kind": "tools",
+    "message": "live tools 0 → 7"
+  },
+  {
+    "ts": "2026-12-09T11:35:51Z",
+    "app_id": 99,
+    "app": "YouTube Transcript",
+    "kind": "servers",
+    "message": "registry servers 38 → 39 (+1)"
+  },
+  {
     "ts": "2026-12-08T18:40:41Z",
     "app_id": 33,
     "app": "LinkedIn Ads",
@@ -1272,131 +1398,5 @@
     "app": "Telegram",
     "kind": "servers",
     "message": "registry servers 16 → 17 (+1)"
-  },
-  {
-    "ts": "2026-11-26T21:40:36Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,937 → 18,041 (+104)"
-  },
-  {
-    "ts": "2026-11-26T21:40:36Z",
-    "app_id": 85,
-    "app": "iPayX",
-    "kind": "tools",
-    "message": "live tools 4 → 5"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 3,
-    "app": "Pipedrive",
-    "kind": "tools",
-    "message": "live tools 49 → 53"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 4,
-    "app": "Attio",
-    "kind": "servers",
-    "message": "registry servers 5 → 6 (+1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 12,
-    "app": "Intercom",
-    "kind": "tools",
-    "message": "live tools 49 → 53"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 13,
-    "app": "Freshdesk",
-    "kind": "tools",
-    "message": "live tools 49 → 53"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 16,
-    "app": "LiveAgent",
-    "kind": "status",
-    "message": "MCP status none → community"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 16,
-    "app": "LiveAgent",
-    "kind": "servers",
-    "message": "registry servers 0 → 1 (+1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 22,
-    "app": "Twilio",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 22,
-    "app": "Twilio",
-    "kind": "tools",
-    "message": "live tools 49 → 53"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 23,
-    "app": "Zoho Cliq",
-    "kind": "tools",
-    "message": "live tools 49 → 53"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "servers",
-    "message": "registry servers 16 → 15 (-1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 36,
-    "app": "Klaviyo",
-    "kind": "servers",
-    "message": "registry servers 5 → 6 (+1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 40,
-    "app": "SendGrid",
-    "kind": "tools",
-    "message": "live tools 47 → 51"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 9 → 10 (+1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 17,888 → 17,937 (+49)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 57,
-    "app": "Bright Data",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-11-26T08:29:46Z",
-    "app_id": 61,
-    "app": "GitHub",
-    "kind": "servers",
-    "message": "registry servers 18 → 19 (+1)"
   }
 ]
