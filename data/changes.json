@@ -1,5 +1,117 @@
 [
   {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 2,
+    "app": "HubSpot",
+    "kind": "servers",
+    "message": "registry servers 9 → 10 (+1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 21,
+    "app": "Slack",
+    "kind": "servers",
+    "message": "registry servers 13 → 14 (+1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 18 → 19 (+1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 33,
+    "app": "LinkedIn Ads",
+    "kind": "servers",
+    "message": "registry servers 31 → 30 (-1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 38,
+    "app": "Pinterest",
+    "kind": "servers",
+    "message": "registry servers 23 → 22 (-1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 28 → 27 (-1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 25 → 27 (+2)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 20,112 → 20,252 (+140)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 39 → 43"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 60,
+    "app": "Clay",
+    "kind": "servers",
+    "message": "registry servers 4 → 3 (-1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 60,
+    "app": "Clay",
+    "kind": "tools",
+    "message": "live tools 52 → 0"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 19 → 21 (+2)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 13 → 14 (+1)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 87,
+    "app": "Xero",
+    "kind": "servers",
+    "message": "registry servers 11 → 13 (+2)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 87,
+    "app": "Xero",
+    "kind": "stars",
+    "message": "repo ★ 96 → 0 (-96)"
+  },
+  {
+    "ts": "2026-12-10T22:57:26Z",
+    "app_id": 98,
+    "app": "Mermaid CLI",
+    "kind": "servers",
+    "message": "registry servers 8 → 9 (+1)"
+  },
+  {
     "ts": "2026-12-10T03:14:33Z",
     "app_id": 2,
     "app": "HubSpot",
@@ -1286,117 +1398,5 @@
     "app": "Salesforce Commerce Cloud",
     "kind": "site",
     "message": "site went down"
-  },
-  {
-    "ts": "2026-11-28T07:57:32Z",
-    "app_id": 50,
-    "app": "fanbasis",
-    "kind": "site",
-    "message": "site went down"
-  },
-  {
-    "ts": "2026-11-28T07:57:32Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 18,185 → 18,229 (+44)"
-  },
-  {
-    "ts": "2026-11-28T07:57:32Z",
-    "app_id": 65,
-    "app": "Supabase",
-    "kind": "servers",
-    "message": "registry servers 9 → 10 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 1,
-    "app": "Salesforce",
-    "kind": "servers",
-    "message": "registry servers 19 → 20 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 2,
-    "app": "HubSpot",
-    "kind": "tools",
-    "message": "live tools 0 → 147"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 3,
-    "app": "Pipedrive",
-    "kind": "servers",
-    "message": "registry servers 6 → 7 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 3,
-    "app": "Pipedrive",
-    "kind": "stars",
-    "message": "repo ★ 89 → 0 (-89)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 3,
-    "app": "Pipedrive",
-    "kind": "tools",
-    "message": "live tools 53 → 147"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 4,
-    "app": "Attio",
-    "kind": "servers",
-    "message": "registry servers 6 → 7 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 7,
-    "app": "Zoho CRM",
-    "kind": "servers",
-    "message": "registry servers 33 → 34 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "servers",
-    "message": "registry servers 16 → 17 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 34,
-    "app": "GoHighLevel",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 44,
-    "app": "Salesforce Commerce Cloud",
-    "kind": "servers",
-    "message": "registry servers 19 → 20 (+1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 18,101 → 18,185 (+84)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "servers",
-    "message": "registry servers 3 → 2 (-1)"
-  },
-  {
-    "ts": "2026-11-27T21:25:05Z",
-    "app_id": 86,
-    "app": "QuickBooks",
-    "kind": "servers",
-    "message": "registry servers 10 → 12 (+2)"
   }
 ]
