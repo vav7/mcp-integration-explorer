@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-11T15:17:43Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 20 → 19 (-1)"
+  },
+  {
+    "ts": "2026-12-11T15:17:43Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 27 → 26 (-1)"
+  },
+  {
+    "ts": "2026-12-11T15:17:43Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 20,252 → 20,357 (+105)"
+  },
+  {
+    "ts": "2026-12-11T15:17:43Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 21 → 22 (+1)"
+  },
+  {
+    "ts": "2026-12-11T15:17:43Z",
+    "app_id": 98,
+    "app": "Mermaid CLI",
+    "kind": "servers",
+    "message": "registry servers 9 → 10 (+1)"
+  },
+  {
     "ts": "2026-12-10T22:57:26Z",
     "app_id": 2,
     "app": "HubSpot",
@@ -1363,40 +1398,5 @@
     "app": "Binance",
     "kind": "servers",
     "message": "registry servers 5 → 6 (+1)"
-  },
-  {
-    "ts": "2026-11-28T20:13:27Z",
-    "app_id": 83,
-    "app": "Binance",
-    "kind": "tools",
-    "message": "live tools 1 → 5"
-  },
-  {
-    "ts": "2026-11-28T20:13:27Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 35 → 36 (+1)"
-  },
-  {
-    "ts": "2026-11-28T07:57:32Z",
-    "app_id": 32,
-    "app": "Meta Ads",
-    "kind": "servers",
-    "message": "registry servers 17 → 18 (+1)"
-  },
-  {
-    "ts": "2026-11-28T07:57:32Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 27 → 28 (+1)"
-  },
-  {
-    "ts": "2026-11-28T07:57:32Z",
-    "app_id": 44,
-    "app": "Salesforce Commerce Cloud",
-    "kind": "site",
-    "message": "site went down"
   }
 ]
