@@ -2481,5 +2481,18 @@
     "responding": 99,
     "reachable": 93,
     "avg_readiness": 51.6
+  },
+  {
+    "ts": "2026-12-12T09:42:20Z",
+    "official": 15,
+    "community": 77,
+    "none": 8,
+    "servers": 795,
+    "tools": 834,
+    "downloads": 149868,
+    "stars": 33702,
+    "responding": 99,
+    "reachable": 94,
+    "avg_readiness": 51.7
   }
 ]
