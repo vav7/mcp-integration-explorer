@@ -1,5 +1,89 @@
 [
   {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 26,
+    "app": "Discord",
+    "kind": "servers",
+    "message": "registry servers 16 → 15 (-1)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 38,
+    "app": "Pinterest",
+    "kind": "servers",
+    "message": "registry servers 22 → 21 (-1)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 25 → 23 (-2)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 25 → 24 (-1)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 20,446 → 20,536 (+90)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 61,
+    "app": "GitHub",
+    "kind": "servers",
+    "message": "registry servers 22 → 21 (-1)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 67,
+    "app": "Snowflake",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 67,
+    "app": "Snowflake",
+    "kind": "stars",
+    "message": "repo ★ 302 → 0 (-302)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 69,
+    "app": "Datadog",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 69,
+    "app": "Datadog",
+    "kind": "stars",
+    "message": "repo ★ 33 → 0 (-33)"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 79,
+    "app": "Smartsheet",
+    "kind": "site",
+    "message": "site went down"
+  },
+  {
+    "ts": "2026-12-13T04:35:41Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 14 → 15 (+1)"
+  },
+  {
     "ts": "2026-12-12T09:42:20Z",
     "app_id": 18,
     "app": "Help Scout",
@@ -1314,89 +1398,5 @@
     "app": "Apify",
     "kind": "stars",
     "message": "repo ★ 18,427 → 18,500 (+73)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 1,
-    "app": "Salesforce",
-    "kind": "servers",
-    "message": "registry servers 20 → 19 (-1)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 7,
-    "app": "Zoho CRM",
-    "kind": "servers",
-    "message": "registry servers 34 → 36 (+2)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 23,
-    "app": "Zoho Cliq",
-    "kind": "servers",
-    "message": "registry servers 5 → 7 (+2)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 17 → 16 (-1)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 32,
-    "app": "Meta Ads",
-    "kind": "servers",
-    "message": "registry servers 18 → 15 (-3)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 28 → 25 (-3)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 27 → 26 (-1)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 10 → 12 (+2)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 44,
-    "app": "Salesforce Commerce Cloud",
-    "kind": "servers",
-    "message": "registry servers 20 → 19 (-1)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 18,353 → 18,427 (+74)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 67,
-    "app": "Snowflake",
-    "kind": "servers",
-    "message": "registry servers 9 → 10 (+1)"
-  },
-  {
-    "ts": "2026-11-29T20:38:42Z",
-    "app_id": 68,
-    "app": "MongoDB Atlas",
-    "kind": "servers",
-    "message": "registry servers 12 → 13 (+1)"
   }
 ]
