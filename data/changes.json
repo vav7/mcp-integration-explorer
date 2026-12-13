@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-13T21:49:38Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 24 → 23 (-1)"
+  },
+  {
+    "ts": "2026-12-13T21:49:38Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 20,536 → 20,641 (+105)"
+  },
+  {
+    "ts": "2026-12-13T21:49:38Z",
+    "app_id": 79,
+    "app": "Smartsheet",
+    "kind": "site",
+    "message": "site came up"
+  },
+  {
+    "ts": "2026-12-13T21:49:38Z",
+    "app_id": 84,
+    "app": "Paygent Connect",
+    "kind": "site",
+    "message": "site went down"
+  },
+  {
     "ts": "2026-12-13T04:35:41Z",
     "app_id": 26,
     "app": "Discord",
@@ -1370,33 +1398,5 @@
     "app": "Harvest",
     "kind": "servers",
     "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "tools",
-    "message": "live tools 0 → 2"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 92,
-    "app": "Otter AI",
-    "kind": "tools",
-    "message": "live tools 27 → 32"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 36 → 35 (-1)"
-  },
-  {
-    "ts": "2026-11-30T08:35:53Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 18,427 → 18,500 (+73)"
   }
 ]
