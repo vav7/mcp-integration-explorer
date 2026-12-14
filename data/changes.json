@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-14T14:23:40Z",
+    "app_id": 14,
+    "app": "Front",
+    "kind": "servers",
+    "message": "registry servers 6 → 5 (-1)"
+  },
+  {
+    "ts": "2026-12-14T14:23:40Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 18 → 17 (-1)"
+  },
+  {
+    "ts": "2026-12-14T14:23:40Z",
+    "app_id": 52,
+    "app": "SE Ranking",
+    "kind": "servers",
+    "message": "registry servers 7 → 8 (+1)"
+  },
+  {
+    "ts": "2026-12-14T14:23:40Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 20,641 → 20,753 (+112)"
+  },
+  {
+    "ts": "2026-12-14T14:23:40Z",
+    "app_id": 84,
+    "app": "Paygent Connect",
+    "kind": "site",
+    "message": "site came up"
+  },
+  {
     "ts": "2026-12-13T21:49:38Z",
     "app_id": 41,
     "app": "Shopify",
@@ -1363,40 +1398,5 @@
     "app": "LinkedIn Ads",
     "kind": "servers",
     "message": "registry servers 27 → 28 (+1)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 52,
-    "app": "SE Ranking",
-    "kind": "servers",
-    "message": "registry servers 6 → 7 (+1)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 18,500 → 18,635 (+135)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 71,
-    "app": "Notion",
-    "kind": "servers",
-    "message": "registry servers 14 → 13 (-1)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 79,
-    "app": "Smartsheet",
-    "kind": "site",
-    "message": "site went down"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
   }
 ]
