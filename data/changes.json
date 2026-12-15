@@ -1,5 +1,103 @@
 [
   {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 4,
+    "app": "Attio",
+    "kind": "servers",
+    "message": "registry servers 7 → 6 (-1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 40 → 39 (-1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 17 → 18 (+1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 28,
+    "app": "WhatsApp Business",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 36,
+    "app": "Klaviyo",
+    "kind": "servers",
+    "message": "registry servers 6 → 7 (+1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 49,
+    "app": "Amazon Selling Partner",
+    "kind": "servers",
+    "message": "registry servers 8 → 9 (+1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 20,753 → 20,937 (+184)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 43 → 44"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 64,
+    "app": "Cloudflare",
+    "kind": "stars",
+    "message": "repo ★ 4,533 → 4,539 (+6)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 80,
+    "app": "Harvest",
+    "kind": "tools",
+    "message": "live tools 6 → 7"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 15 → 16 (+1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 98,
+    "app": "Mermaid CLI",
+    "kind": "status",
+    "message": "MCP status community → vendor_official"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 98,
+    "app": "Mermaid CLI",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
+    "ts": "2026-12-15T14:02:52Z",
+    "app_id": 99,
+    "app": "YouTube Transcript",
+    "kind": "servers",
+    "message": "registry servers 41 → 43 (+2)"
+  },
+  {
     "ts": "2026-12-14T14:23:40Z",
     "app_id": 14,
     "app": "Front",
@@ -1300,103 +1398,5 @@
     "app": "Apify",
     "kind": "stars",
     "message": "repo ★ 18,635 → 18,839 (+204)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 61,
-    "app": "GitHub",
-    "kind": "tools",
-    "message": "live tools 4 → 10"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 71,
-    "app": "Notion",
-    "kind": "servers",
-    "message": "registry servers 13 → 14 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 73,
-    "app": "Linear",
-    "kind": "servers",
-    "message": "registry servers 13 → 14 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 74,
-    "app": "Jira",
-    "kind": "servers",
-    "message": "registry servers 15 → 16 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 75,
-    "app": "Asana",
-    "kind": "tools",
-    "message": "live tools 54 → 11"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 79,
-    "app": "Smartsheet",
-    "kind": "site",
-    "message": "site came up"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "tools",
-    "message": "live tools 2 → 6"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 81,
-    "app": "Stripe",
-    "kind": "servers",
-    "message": "registry servers 18 → 19 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 81,
-    "app": "Stripe",
-    "kind": "stars",
-    "message": "repo ★ 2,102 → 2,107 (+5)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 82,
-    "app": "Plaid",
-    "kind": "tools",
-    "message": "live tools 51 → 8"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 7,
-    "app": "Zoho CRM",
-    "kind": "servers",
-    "message": "registry servers 36 → 38 (+2)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 22,
-    "app": "Twilio",
-    "kind": "servers",
-    "message": "registry servers 4 → 5 (+1)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 23,
-    "app": "Zoho Cliq",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-12-01T02:23:17Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "servers",
-    "message": "registry servers 27 → 28 (+1)"
   }
 ]
