@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-16T21:10:43Z",
+    "app_id": 31,
+    "app": "Google Ads",
+    "kind": "servers",
+    "message": "registry servers 32 → 33 (+1)"
+  },
+  {
+    "ts": "2026-12-16T21:10:43Z",
+    "app_id": 52,
+    "app": "SE Ranking",
+    "kind": "servers",
+    "message": "registry servers 7 → 6 (-1)"
+  },
+  {
+    "ts": "2026-12-16T21:10:43Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,066 → 21,162 (+96)"
+  },
+  {
+    "ts": "2026-12-16T21:10:43Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 44 → 43"
+  },
+  {
+    "ts": "2026-12-16T21:10:43Z",
+    "app_id": 80,
+    "app": "Harvest",
+    "kind": "tools",
+    "message": "live tools 7 → 3"
+  },
+  {
     "ts": "2026-12-16T08:40:25Z",
     "app_id": 3,
     "app": "Pipedrive",
@@ -1363,40 +1398,5 @@
     "app": "Intercom",
     "kind": "tools",
     "message": "live tools 53 → 10"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 13,
-    "app": "Freshdesk",
-    "kind": "tools",
-    "message": "live tools 53 → 10"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 19 → 20 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 21,
-    "app": "Slack",
-    "kind": "servers",
-    "message": "registry servers 14 → 15 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 23,
-    "app": "Zoho Cliq",
-    "kind": "tools",
-    "message": "live tools 53 → 10"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "tools",
-    "message": "live tools 4 → 10"
   }
 ]
