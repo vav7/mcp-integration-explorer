@@ -1,5 +1,54 @@
 [
   {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 18 → 19 (+1)"
+  },
+  {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 22 → 23 (+1)"
+  },
+  {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,162 → 21,205 (+43)"
+  },
+  {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 43 → 44"
+  },
+  {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 61,
+    "app": "GitHub",
+    "kind": "servers",
+    "message": "registry servers 21 → 22 (+1)"
+  },
+  {
+    "ts": "2026-12-17T06:01:01Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 16 → 15 (-1)"
+  },
+  {
     "ts": "2026-12-16T21:10:43Z",
     "app_id": 31,
     "app": "Google Ads",
@@ -1349,54 +1398,5 @@
     "app": "Apify",
     "kind": "stars",
     "message": "repo ★ 18,839 → 19,041 (+202)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 71,
-    "app": "Notion",
-    "kind": "servers",
-    "message": "registry servers 14 → 13 (-1)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 79,
-    "app": "Smartsheet",
-    "kind": "tools",
-    "message": "live tools 3 → 0"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 92,
-    "app": "Otter AI",
-    "kind": "tools",
-    "message": "live tools 32 → 38"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 35 → 33 (-2)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 9,
-    "app": "Copper",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 9,
-    "app": "Copper",
-    "kind": "stars",
-    "message": "repo ★ 1 → 38 (+37)"
-  },
-  {
-    "ts": "2026-12-02T02:49:38Z",
-    "app_id": 12,
-    "app": "Intercom",
-    "kind": "tools",
-    "message": "live tools 53 → 10"
   }
 ]
