@@ -1,5 +1,61 @@
 [
   {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 2,
+    "app": "HubSpot",
+    "kind": "tools",
+    "message": "live tools 150 → 45"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 3,
+    "app": "Pipedrive",
+    "kind": "tools",
+    "message": "live tools 150 → 45"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,205 → 21,255 (+50)"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 59,
+    "app": "Waterfall.io",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 64,
+    "app": "Cloudflare",
+    "kind": "servers",
+    "message": "registry servers 5 → 6 (+1)"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 67,
+    "app": "Snowflake",
+    "kind": "servers",
+    "message": "registry servers 11 → 12 (+1)"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 69,
+    "app": "Datadog",
+    "kind": "servers",
+    "message": "registry servers 5 → 6 (+1)"
+  },
+  {
+    "ts": "2026-12-17T13:18:38Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 22 → 23 (+1)"
+  },
+  {
     "ts": "2026-12-17T06:01:01Z",
     "app_id": 27,
     "app": "Telegram",
@@ -1342,61 +1398,5 @@
     "app": "Coda",
     "kind": "servers",
     "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 81,
-    "app": "Stripe",
-    "kind": "stars",
-    "message": "repo ★ 2,108 → 2,114 (+6)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 92,
-    "app": "Otter AI",
-    "kind": "tools",
-    "message": "live tools 38 → 39"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 94,
-    "app": "Consensus",
-    "kind": "servers",
-    "message": "registry servers 10 → 11 (+1)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 17,
-    "app": "Plain",
-    "kind": "servers",
-    "message": "registry servers 6 → 5 (-1)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 25 → 27 (+2)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 13 → 14 (+1)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 51,
-    "app": "DataForSEO",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-03T07:38:20Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 18,839 → 19,041 (+202)"
   }
 ]
