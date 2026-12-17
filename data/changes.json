@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-17T22:12:17Z",
+    "app_id": 1,
+    "app": "Salesforce",
+    "kind": "servers",
+    "message": "registry servers 19 → 18 (-1)"
+  },
+  {
+    "ts": "2026-12-17T22:12:17Z",
+    "app_id": 33,
+    "app": "LinkedIn Ads",
+    "kind": "servers",
+    "message": "registry servers 31 → 30 (-1)"
+  },
+  {
+    "ts": "2026-12-17T22:12:17Z",
+    "app_id": 38,
+    "app": "Pinterest",
+    "kind": "servers",
+    "message": "registry servers 21 → 20 (-1)"
+  },
+  {
+    "ts": "2026-12-17T22:12:17Z",
+    "app_id": 44,
+    "app": "Salesforce Commerce Cloud",
+    "kind": "servers",
+    "message": "registry servers 19 → 18 (-1)"
+  },
+  {
+    "ts": "2026-12-17T22:12:17Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,255 → 21,329 (+74)"
+  },
+  {
+    "ts": "2026-12-17T22:12:17Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 15 → 14 (-1)"
+  },
+  {
     "ts": "2026-12-17T13:18:38Z",
     "app_id": 2,
     "app": "HubSpot",
@@ -1356,47 +1398,5 @@
     "app": "Waterfall.io",
     "kind": "servers",
     "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "tools",
-    "message": "live tools 0 → 48"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 67,
-    "app": "Snowflake",
-    "kind": "tools",
-    "message": "live tools 31 → 0"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 68,
-    "app": "MongoDB Atlas",
-    "kind": "servers",
-    "message": "registry servers 13 → 12 (-1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 69,
-    "app": "Datadog",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 78,
-    "app": "Coda",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
   }
 ]
