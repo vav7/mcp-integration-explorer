@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-18T22:07:13Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 18 → 19 (+1)"
+  },
+  {
+    "ts": "2026-12-18T22:07:13Z",
+    "app_id": 38,
+    "app": "Pinterest",
+    "kind": "servers",
+    "message": "registry servers 20 → 19 (-1)"
+  },
+  {
+    "ts": "2026-12-18T22:07:13Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,421 → 21,484 (+63)"
+  },
+  {
+    "ts": "2026-12-18T22:07:13Z",
+    "app_id": 93,
+    "app": "Fathom",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
     "ts": "2026-12-18T12:55:57Z",
     "app_id": 27,
     "app": "Telegram",
@@ -1370,33 +1398,5 @@
     "app": "Notion",
     "kind": "servers",
     "message": "registry servers 13 → 12 (-1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 7,
-    "app": "Zoho CRM",
-    "kind": "servers",
-    "message": "registry servers 38 → 39 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 14,
-    "app": "Front",
-    "kind": "servers",
-    "message": "registry servers 5 → 4 (-1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 19,
-    "app": "Gorgias",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 16 → 17 (+1)"
   }
 ]
