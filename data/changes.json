@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-18T12:55:57Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 19 → 20 (+1)"
+  },
+  {
+    "ts": "2026-12-18T12:55:57Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,368 → 21,421 (+53)"
+  },
+  {
+    "ts": "2026-12-18T12:55:57Z",
+    "app_id": 57,
+    "app": "Bright Data",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
+    "ts": "2026-12-18T12:55:57Z",
+    "app_id": 58,
+    "app": "Sherlock",
+    "kind": "servers",
+    "message": "registry servers 1 → 2 (+1)"
+  },
+  {
+    "ts": "2026-12-18T12:55:57Z",
+    "app_id": 97,
+    "app": "higgsfield",
+    "kind": "tools",
+    "message": "live tools 0 → 7"
+  },
+  {
     "ts": "2026-12-18T05:31:45Z",
     "app_id": 34,
     "app": "GoHighLevel",
@@ -1363,40 +1398,5 @@
     "app": "Telegram",
     "kind": "servers",
     "message": "registry servers 16 → 17 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 30,
-    "app": "Vonage",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "servers",
-    "message": "registry servers 28 → 29 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 38,
-    "app": "Pinterest",
-    "kind": "servers",
-    "message": "registry servers 21 → 22 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 27 → 30 (+3)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 40,
-    "app": "SendGrid",
-    "kind": "servers",
-    "message": "registry servers 6 → 7 (+1)"
   }
 ]
