@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-18T05:31:45Z",
+    "app_id": 34,
+    "app": "GoHighLevel",
+    "kind": "site",
+    "message": "site came up"
+  },
+  {
+    "ts": "2026-12-18T05:31:45Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,329 → 21,368 (+39)"
+  },
+  {
+    "ts": "2026-12-18T05:31:45Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 14 → 13 (-1)"
+  },
+  {
     "ts": "2026-12-17T22:12:17Z",
     "app_id": 1,
     "app": "Salesforce",
@@ -1377,26 +1398,5 @@
     "app": "SendGrid",
     "kind": "servers",
     "message": "registry servers 6 → 7 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 43,
-    "app": "BigCommerce",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,041 → 19,200 (+159)"
-  },
-  {
-    "ts": "2026-12-04T08:00:53Z",
-    "app_id": 59,
-    "app": "Waterfall.io",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
   }
 ]
