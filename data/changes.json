@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-19T21:27:07Z",
+    "app_id": 32,
+    "app": "Meta Ads",
+    "kind": "servers",
+    "message": "registry servers 13 → 14 (+1)"
+  },
+  {
+    "ts": "2026-12-19T21:27:07Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 23 → 25 (+2)"
+  },
+  {
+    "ts": "2026-12-19T21:27:07Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,547 → 21,614 (+67)"
+  },
+  {
     "ts": "2026-12-19T12:23:06Z",
     "app_id": 27,
     "app": "Telegram",
@@ -1377,26 +1398,5 @@
     "app": "HubSpot",
     "kind": "servers",
     "message": "registry servers 10 → 9 (-1)"
-  },
-  {
-    "ts": "2026-12-04T20:57:23Z",
-    "app_id": 24,
-    "app": "Lark (Larksuite)",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-12-04T20:57:23Z",
-    "app_id": 24,
-    "app": "Lark (Larksuite)",
-    "kind": "tools",
-    "message": "live tools 0 → 12"
-  },
-  {
-    "ts": "2026-12-04T20:57:23Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 17 → 18 (+1)"
   }
 ]
