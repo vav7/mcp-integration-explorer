@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-19T05:23:19Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,484 → 21,505 (+21)"
+  },
+  {
+    "ts": "2026-12-19T05:23:19Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 23 → 24 (+1)"
+  },
+  {
     "ts": "2026-12-18T22:07:13Z",
     "app_id": 18,
     "app": "Help Scout",
@@ -1384,19 +1398,5 @@
     "app": "Neo4j",
     "kind": "servers",
     "message": "registry servers 6 → 7 (+1)"
-  },
-  {
-    "ts": "2026-12-04T20:57:23Z",
-    "app_id": 67,
-    "app": "Snowflake",
-    "kind": "tools",
-    "message": "live tools 0 → 31"
-  },
-  {
-    "ts": "2026-12-04T20:57:23Z",
-    "app_id": 71,
-    "app": "Notion",
-    "kind": "servers",
-    "message": "registry servers 13 → 12 (-1)"
   }
 ]
