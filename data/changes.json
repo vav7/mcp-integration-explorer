@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-20T12:29:41Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 39 → 40 (+1)"
+  },
+  {
+    "ts": "2026-12-20T12:29:41Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,651 → 21,691 (+40)"
+  },
+  {
     "ts": "2026-12-20T05:12:49Z",
     "app_id": 29,
     "app": "Aircall",
@@ -1384,19 +1398,5 @@
     "app": "Notion",
     "kind": "servers",
     "message": "registry servers 12 → 11 (-1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 76,
-    "app": "Monday.com",
-    "kind": "tools",
-    "message": "live tools 3 → 5"
-  },
-  {
-    "ts": "2026-12-05T07:57:46Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 20 → 19 (-1)"
   }
 ]
