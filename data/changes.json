@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-20T05:12:49Z",
+    "app_id": 29,
+    "app": "Aircall",
+    "kind": "servers",
+    "message": "registry servers 2 → 3 (+1)"
+  },
+  {
+    "ts": "2026-12-20T05:12:49Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 23 → 24 (+1)"
+  },
+  {
+    "ts": "2026-12-20T05:12:49Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,614 → 21,651 (+37)"
+  },
+  {
+    "ts": "2026-12-20T05:12:49Z",
+    "app_id": 76,
+    "app": "Monday.com",
+    "kind": "servers",
+    "message": "registry servers 6 → 8 (+2)"
+  },
+  {
+    "ts": "2026-12-20T05:12:49Z",
+    "app_id": 98,
+    "app": "Mermaid CLI",
+    "kind": "servers",
+    "message": "registry servers 11 → 9 (-2)"
+  },
+  {
     "ts": "2026-12-19T21:27:07Z",
     "app_id": 32,
     "app": "Meta Ads",
@@ -1363,40 +1398,5 @@
     "app": "Help Scout",
     "kind": "servers",
     "message": "registry servers 20 → 19 (-1)"
-  },
-  {
-    "ts": "2026-12-05T07:57:46Z",
-    "app_id": 31,
-    "app": "Google Ads",
-    "kind": "servers",
-    "message": "registry servers 34 → 32 (-2)"
-  },
-  {
-    "ts": "2026-12-05T07:57:46Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 26 → 25 (-1)"
-  },
-  {
-    "ts": "2026-12-05T07:57:46Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,298 → 19,338 (+40)"
-  },
-  {
-    "ts": "2026-12-05T07:57:46Z",
-    "app_id": 61,
-    "app": "GitHub",
-    "kind": "servers",
-    "message": "registry servers 20 → 21 (+1)"
-  },
-  {
-    "ts": "2026-12-04T20:57:23Z",
-    "app_id": 2,
-    "app": "HubSpot",
-    "kind": "servers",
-    "message": "registry servers 10 → 9 (-1)"
   }
 ]
