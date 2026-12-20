@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-20T21:43:47Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "tools",
+    "message": "live tools 6 → 0"
+  },
+  {
+    "ts": "2026-12-20T21:43:47Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,691 → 21,743 (+52)"
+  },
+  {
+    "ts": "2026-12-20T21:43:47Z",
+    "app_id": 70,
+    "app": "Sentry",
+    "kind": "servers",
+    "message": "registry servers 1 → 2 (+1)"
+  },
+  {
+    "ts": "2026-12-20T21:43:47Z",
+    "app_id": 70,
+    "app": "Sentry",
+    "kind": "tools",
+    "message": "live tools 0 → 6"
+  },
+  {
+    "ts": "2026-12-20T21:43:47Z",
+    "app_id": 92,
+    "app": "Otter AI",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
     "ts": "2026-12-20T12:29:41Z",
     "app_id": 7,
     "app": "Zoho CRM",
@@ -1363,40 +1398,5 @@
     "app": "Twilio",
     "kind": "servers",
     "message": "registry servers 5 → 6 (+1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 32,
-    "app": "Meta Ads",
-    "kind": "servers",
-    "message": "registry servers 15 → 14 (-1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 31 → 30 (-1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,338 → 19,406 (+68)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 61,
-    "app": "GitHub",
-    "kind": "servers",
-    "message": "registry servers 21 → 22 (+1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 71,
-    "app": "Notion",
-    "kind": "servers",
-    "message": "registry servers 12 → 11 (-1)"
   }
 ]
