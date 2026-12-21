@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-21T05:50:27Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "tools",
+    "message": "live tools 0 → 6"
+  },
+  {
+    "ts": "2026-12-21T05:50:27Z",
+    "app_id": 45,
+    "app": "Magento (Adobe Commerce)",
+    "kind": "servers",
+    "message": "registry servers 17 → 18 (+1)"
+  },
+  {
+    "ts": "2026-12-21T05:50:27Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,743 → 21,781 (+38)"
+  },
+  {
+    "ts": "2026-12-21T05:50:27Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 25 → 26 (+1)"
+  },
+  {
+    "ts": "2026-12-21T05:50:27Z",
+    "app_id": 87,
+    "app": "Xero",
+    "kind": "servers",
+    "message": "registry servers 13 → 12 (-1)"
+  },
+  {
     "ts": "2026-12-20T21:43:47Z",
     "app_id": 18,
     "app": "Help Scout",
@@ -1363,40 +1398,5 @@
     "app": "Apify",
     "kind": "stars",
     "message": "repo ★ 19,406 → 19,455 (+49)"
-  },
-  {
-    "ts": "2026-12-06T07:43:54Z",
-    "app_id": 82,
-    "app": "Plaid",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-06T07:43:54Z",
-    "app_id": 92,
-    "app": "Otter AI",
-    "kind": "tools",
-    "message": "live tools 39 → 45"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 11,
-    "app": "Zendesk",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 12,
-    "app": "Intercom",
-    "kind": "servers",
-    "message": "registry servers 3 → 4 (+1)"
-  },
-  {
-    "ts": "2026-12-05T20:37:30Z",
-    "app_id": 22,
-    "app": "Twilio",
-    "kind": "servers",
-    "message": "registry servers 5 → 6 (+1)"
   }
 ]
