@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-22T23:14:49Z",
+    "app_id": 8,
+    "app": "Close",
+    "kind": "servers",
+    "message": "registry servers 4 → 5 (+1)"
+  },
+  {
+    "ts": "2026-12-22T23:14:49Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 20 → 21 (+1)"
+  },
+  {
+    "ts": "2026-12-22T23:14:49Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,021 → 22,073 (+52)"
+  },
+  {
+    "ts": "2026-12-22T23:14:49Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 44 → 46"
+  },
+  {
+    "ts": "2026-12-22T23:14:49Z",
+    "app_id": 71,
+    "app": "Notion",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
+    "ts": "2026-12-22T23:14:49Z",
+    "app_id": 98,
+    "app": "Mermaid CLI",
+    "kind": "stars",
+    "message": "repo ★ 657 → 0 (-657)"
+  },
+  {
     "ts": "2026-12-22T14:14:02Z",
     "app_id": 2,
     "app": "HubSpot",
@@ -1356,47 +1398,5 @@
     "app": "LinkedIn Ads",
     "kind": "servers",
     "message": "registry servers 29 → 30 (+1)"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 17 → 18 (+1)"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,723 → 19,854 (+131)"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "tools",
-    "message": "live tools 48 → 51"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 65,
-    "app": "Supabase",
-    "kind": "stars",
-    "message": "repo ★ 3,038 → 3,043 (+5)"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 66,
-    "app": "Neo4j",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 66,
-    "app": "Neo4j",
-    "kind": "stars",
-    "message": "repo ★ 102 → 1 (-101)"
   }
 ]
