@@ -1,5 +1,96 @@
 [
   {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 2,
+    "app": "HubSpot",
+    "kind": "tools",
+    "message": "live tools 45 → 21"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 3,
+    "app": "Pipedrive",
+    "kind": "tools",
+    "message": "live tools 45 → 21"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 38 → 37 (-1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 19 → 20 (+1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 22 → 23 (+1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 34,
+    "app": "GoHighLevel",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 21,909 → 22,021 (+112)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 72,
+    "app": "Airtable",
+    "kind": "servers",
+    "message": "registry servers 10 → 11 (+1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 73,
+    "app": "Linear",
+    "kind": "servers",
+    "message": "registry servers 15 → 14 (-1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 75,
+    "app": "Asana",
+    "kind": "servers",
+    "message": "registry servers 5 → 6 (+1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 75,
+    "app": "Asana",
+    "kind": "stars",
+    "message": "repo ★ 33 → 0 (-33)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 76,
+    "app": "Monday.com",
+    "kind": "servers",
+    "message": "registry servers 8 → 9 (+1)"
+  },
+  {
+    "ts": "2026-12-22T14:14:02Z",
+    "app_id": 87,
+    "app": "Xero",
+    "kind": "servers",
+    "message": "registry servers 13 → 14 (+1)"
+  },
+  {
     "ts": "2026-12-22T00:44:45Z",
     "app_id": 7,
     "app": "Zoho CRM",
@@ -1307,96 +1398,5 @@
     "app": "Neo4j",
     "kind": "stars",
     "message": "repo ★ 102 → 1 (-101)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 19 → 18 (-1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 32,
-    "app": "Meta Ads",
-    "kind": "servers",
-    "message": "registry servers 14 → 13 (-1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 29 → 28 (-1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 42,
-    "app": "WooCommerce",
-    "kind": "servers",
-    "message": "registry servers 16 → 17 (+1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 43,
-    "app": "BigCommerce",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 45,
-    "app": "Magento (Adobe Commerce)",
-    "kind": "servers",
-    "message": "registry servers 16 → 17 (+1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 46,
-    "app": "Squarespace",
-    "kind": "servers",
-    "message": "registry servers 1 → 2 (+1)"
-  },
-  {
-    "ts": "2026-12-08T02:12:25Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,592 → 19,723 (+131)"
-  },
-  {
-    "ts": "2026-12-07T08:25:56Z",
-    "app_id": 7,
-    "app": "Zoho CRM",
-    "kind": "servers",
-    "message": "registry servers 40 → 39 (-1)"
-  },
-  {
-    "ts": "2026-12-07T08:25:56Z",
-    "app_id": 14,
-    "app": "Front",
-    "kind": "servers",
-    "message": "registry servers 4 → 5 (+1)"
-  },
-  {
-    "ts": "2026-12-07T08:25:56Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 20 → 19 (-1)"
-  },
-  {
-    "ts": "2026-12-07T08:25:56Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "servers",
-    "message": "registry servers 17 → 16 (-1)"
-  },
-  {
-    "ts": "2026-12-07T08:25:56Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,532 → 19,592 (+60)"
   }
 ]
