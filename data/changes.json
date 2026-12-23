@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-23T13:58:03Z",
+    "app_id": 14,
+    "app": "Front",
+    "kind": "servers",
+    "message": "registry servers 4 → 3 (-1)"
+  },
+  {
+    "ts": "2026-12-23T13:58:03Z",
+    "app_id": 24,
+    "app": "Lark (Larksuite)",
+    "kind": "tools",
+    "message": "live tools 12 → 13"
+  },
+  {
+    "ts": "2026-12-23T13:58:03Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,115 → 22,168 (+53)"
+  },
+  {
+    "ts": "2026-12-23T13:58:03Z",
+    "app_id": 65,
+    "app": "Supabase",
+    "kind": "servers",
+    "message": "registry servers 10 → 9 (-1)"
+  },
+  {
     "ts": "2026-12-23T06:10:41Z",
     "app_id": 55,
     "app": "Apify",
@@ -1370,33 +1398,5 @@
     "app": "Slack",
     "kind": "servers",
     "message": "registry servers 15 → 13 (-2)"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,854 → 19,982 (+128)"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 56,
-    "app": "Firecrawl",
-    "kind": "tools",
-    "message": "live tools 38 → 39"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "tools",
-    "message": "live tools 51 → 52"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 65,
-    "app": "Supabase",
-    "kind": "servers",
-    "message": "registry servers 10 → 11 (+1)"
   }
 ]
