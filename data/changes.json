@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-23T06:10:41Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,073 → 22,115 (+42)"
+  },
+  {
+    "ts": "2026-12-23T06:10:41Z",
+    "app_id": 61,
+    "app": "GitHub",
+    "kind": "servers",
+    "message": "registry servers 24 → 23 (-1)"
+  },
+  {
+    "ts": "2026-12-23T06:10:41Z",
+    "app_id": 99,
+    "app": "YouTube Transcript",
+    "kind": "servers",
+    "message": "registry servers 42 → 43 (+1)"
+  },
+  {
+    "ts": "2026-12-23T06:10:41Z",
+    "app_id": 100,
+    "app": "Grain",
+    "kind": "servers",
+    "message": "registry servers 4 → 6 (+2)"
+  },
+  {
+    "ts": "2026-12-23T06:10:41Z",
+    "app_id": 100,
+    "app": "Grain",
+    "kind": "tools",
+    "message": "live tools 0 → 3"
+  },
+  {
     "ts": "2026-12-22T23:14:49Z",
     "app_id": 8,
     "app": "Close",
@@ -1363,40 +1398,5 @@
     "app": "Supabase",
     "kind": "servers",
     "message": "registry servers 10 → 11 (+1)"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 97,
-    "app": "higgsfield",
-    "kind": "status",
-    "message": "MCP status none → community"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 97,
-    "app": "higgsfield",
-    "kind": "servers",
-    "message": "registry servers 0 → 1 (+1)"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 97,
-    "app": "higgsfield",
-    "kind": "tools",
-    "message": "live tools 0 → 7"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 38 → 39 (+1)"
-  },
-  {
-    "ts": "2026-12-08T18:40:41Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "servers",
-    "message": "registry servers 29 → 30 (+1)"
   }
 ]
