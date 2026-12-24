@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-24T06:17:18Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,222 → 22,253 (+31)"
+  },
+  {
+    "ts": "2026-12-24T06:17:18Z",
+    "app_id": 56,
+    "app": "Firecrawl",
+    "kind": "tools",
+    "message": "live tools 46 → 41"
+  },
+  {
     "ts": "2026-12-23T23:07:14Z",
     "app_id": 14,
     "app": "Front",
@@ -1382,20 +1396,6 @@
     "ts": "2026-12-09T11:35:51Z",
     "app_id": 14,
     "app": "Front",
-    "kind": "servers",
-    "message": "registry servers 5 → 6 (+1)"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 15,
-    "app": "Pylon",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-09T11:35:51Z",
-    "app_id": 17,
-    "app": "Plain",
     "kind": "servers",
     "message": "registry servers 5 → 6 (+1)"
   }
