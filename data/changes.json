@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-25T14:02:53Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 22 → 23 (+1)"
+  },
+  {
+    "ts": "2026-12-25T14:02:53Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 23 → 22 (-1)"
+  },
+  {
+    "ts": "2026-12-25T14:02:53Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,394 → 22,440 (+46)"
+  },
+  {
     "ts": "2026-12-25T06:16:21Z",
     "app_id": 55,
     "app": "Apify",
@@ -1377,26 +1398,5 @@
     "app": "LinkedIn Ads",
     "kind": "servers",
     "message": "registry servers 30 → 31 (+1)"
-  },
-  {
-    "ts": "2026-12-10T03:14:33Z",
-    "app_id": 46,
-    "app": "Squarespace",
-    "kind": "servers",
-    "message": "registry servers 2 → 3 (+1)"
-  },
-  {
-    "ts": "2026-12-10T03:14:33Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 19,982 → 20,112 (+130)"
-  },
-  {
-    "ts": "2026-12-10T03:14:33Z",
-    "app_id": 64,
-    "app": "Cloudflare",
-    "kind": "servers",
-    "message": "registry servers 7 → 5 (-2)"
   }
 ]
