@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-26T13:18:38Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,530 → 22,578 (+48)"
+  },
+  {
+    "ts": "2026-12-26T13:18:38Z",
+    "app_id": 94,
+    "app": "Consensus",
+    "kind": "servers",
+    "message": "registry servers 12 → 13 (+1)"
+  },
+  {
     "ts": "2026-12-26T06:04:31Z",
     "app_id": 24,
     "app": "Lark (Larksuite)",
@@ -1384,19 +1398,5 @@
     "app": "Clay",
     "kind": "servers",
     "message": "registry servers 4 → 3 (-1)"
-  },
-  {
-    "ts": "2026-12-10T22:57:26Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "tools",
-    "message": "live tools 52 → 0"
-  },
-  {
-    "ts": "2026-12-10T22:57:26Z",
-    "app_id": 81,
-    "app": "Stripe",
-    "kind": "servers",
-    "message": "registry servers 19 → 21 (+2)"
   }
 ]
