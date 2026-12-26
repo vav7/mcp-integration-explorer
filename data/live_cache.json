@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:01:44Z",
+  "generated_at": "2026-12-26T06:04:31Z",
   "app_name": "MCP Integration Explorer",
   "tagline": "Live, source-traceable integration readiness for 100 apps",
   "stats": {
@@ -10,20 +10,20 @@
     "mcp_none": 8,
     "mcp_unknown": 0,
     "mcp_pending": 0,
-    "total_mcp_servers": 827,
-    "websites_reachable": 94,
+    "total_mcp_servers": 825,
+    "websites_reachable": 93,
     "websites_responding": 99,
     "websites_checked": 100,
     "github_repos_found": 80,
-    "total_stars": 34742,
-    "median_latency_ms": 414,
+    "total_stars": 34782,
+    "median_latency_ms": 281,
     "total_downloads": 146499,
     "total_tools": 564,
     "open_endpoints": 41,
     "generic_gateways": 11,
     "auth_gated_endpoints": 58,
     "probed_endpoints": 88,
-    "avg_readiness": 52.0,
+    "avg_readiness": 51.9,
     "maintained_repos": 65,
     "by_category": {
       "AI, Research and Media-native": {
@@ -62,7 +62,7 @@
         "unknown": 0,
         "pending": 0,
         "reachable": 10,
-        "servers": 73,
+        "servers": 72,
         "stars": 280,
         "downloads": 11840,
         "tools": 30,
@@ -77,7 +77,7 @@
         "pending": 0,
         "reachable": 9,
         "servers": 34,
-        "stars": 22575,
+        "stars": 22608,
         "downloads": 1045,
         "tools": 52,
         "avg_readiness": 53.8
@@ -91,10 +91,10 @@
         "pending": 0,
         "reachable": 9,
         "servers": 81,
-        "stars": 7754,
+        "stars": 7759,
         "downloads": 46439,
         "tools": 39,
-        "avg_readiness": 53.1
+        "avg_readiness": 53.2
       },
       "Ecommerce": {
         "apps": 10,
@@ -104,7 +104,7 @@
         "unknown": 0,
         "pending": 0,
         "reachable": 9,
-        "servers": 99,
+        "servers": 98,
         "stars": 2,
         "downloads": 16660,
         "tools": 0,
@@ -119,7 +119,7 @@
         "pending": 0,
         "reachable": 8,
         "servers": 70,
-        "stars": 2200,
+        "stars": 2202,
         "downloads": 1418,
         "tools": 25,
         "avg_readiness": 46.1
@@ -131,12 +131,12 @@
         "none": 0,
         "unknown": 0,
         "pending": 0,
-        "reachable": 10,
+        "reachable": 9,
         "servers": 148,
         "stars": 14,
         "downloads": 12598,
         "tools": 8,
-        "avg_readiness": 54.2
+        "avg_readiness": 53.6
       },
       "Productivity and Project Management": {
         "apps": 10,
@@ -172,22 +172,22 @@
     {
       "name": "MCP Registry",
       "reachable": true,
-      "latency_ms": 224,
-      "last_check": "2026-12-25T23:00:05Z",
+      "latency_ms": 117,
+      "last_check": "2026-12-26T06:03:02Z",
       "detail": "HTTP 200"
     },
     {
       "name": "GitHub API",
       "reachable": true,
-      "latency_ms": 180,
-      "last_check": "2026-12-25T23:00:05Z",
+      "latency_ms": 26,
+      "last_check": "2026-12-26T06:03:02Z",
       "detail": "HTTP 200"
     },
     {
       "name": "npm Registry",
       "reachable": true,
-      "latency_ms": 92,
-      "last_check": "2026-12-25T23:00:05Z",
+      "latency_ms": 371,
+      "last_check": "2026-12-26T06:03:02Z",
       "detail": "HTTP 200"
     }
   ],
@@ -227,8 +227,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 829,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 773,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -601,7 +601,7 @@
           "salesforce"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=salesforce&limit=50",
-        "fetched_at": "2026-12-25T23:00:05Z",
+        "fetched_at": "2026-12-26T06:03:02Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -619,17 +619,17 @@
         "description": "MCP Server for interacting with Salesforce instances",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/kodey-ai/salesforce-mcp",
-        "fetched_at": "2026-12-25T23:00:29Z",
+        "fetched_at": "2026-12-26T06:03:23Z",
         "error": null
       },
       "liveness": {
         "url": "https://salesforce.com",
         "status_code": 200,
-        "latency_ms": 939,
+        "latency_ms": 358,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.salesforce.com/",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [],
@@ -681,7 +681,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:05Z"
+      "last_fetched": "2026-12-26T06:03:02Z"
     },
     {
       "app": {
@@ -736,8 +736,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 880,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 950,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -951,7 +951,7 @@
           "hubspot"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=hubspot&limit=50",
-        "fetched_at": "2026-12-25T23:00:05Z",
+        "fetched_at": "2026-12-26T06:03:02Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -969,17 +969,17 @@
         "description": "HubSpot MCP server for Claude, ChatGPT and Cursor: pipeline and lead-source reports beside Google, Meta and LinkedIn Ads. Read-only, hosted by Sprites.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/sprites-ai/hubspot-mcp-server",
-        "fetched_at": "2026-12-25T23:00:29Z",
+        "fetched_at": "2026-12-26T06:03:23Z",
         "error": null
       },
       "liveness": {
         "url": "https://hubspot.com",
         "status_code": 200,
-        "latency_ms": 3303,
+        "latency_ms": 2964,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.hubspot.com/",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [
@@ -1031,7 +1031,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 20d ago"
+            "detail": "committed 21d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -2163,12 +2163,12 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:29Z"
+        "fetched_at": "2026-12-26T06:04:18Z"
       },
       "tools_count": 21,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:05Z"
+      "last_fetched": "2026-12-26T06:03:02Z"
     },
     {
       "app": {
@@ -2223,8 +2223,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 790,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 884,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -2413,7 +2413,7 @@
           "pipedrive"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=pipedrive&limit=50",
-        "fetched_at": "2026-12-25T23:00:05Z",
+        "fetched_at": "2026-12-26T06:03:02Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -2431,17 +2431,17 @@
         "description": "Pipedrive MCP server for Claude, ChatGPT and Cursor: deals and lead sources beside ad spend; every CRM write is an approval card. Hosted by Sprites.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/sprites-ai/pipedrive-mcp-server",
-        "fetched_at": "2026-12-25T23:00:30Z",
+        "fetched_at": "2026-12-26T06:03:24Z",
         "error": null
       },
       "liveness": {
         "url": "https://pipedrive.com",
         "status_code": 200,
-        "latency_ms": 517,
+        "latency_ms": 311,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.pipedrive.com/",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -2483,7 +2483,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 20d ago"
+            "detail": "committed 21d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -3615,12 +3615,12 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:29Z"
+        "fetched_at": "2026-12-26T06:04:18Z"
       },
       "tools_count": 21,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:05Z"
+      "last_fetched": "2026-12-26T06:03:02Z"
     },
     {
       "app": {
@@ -3658,7 +3658,7 @@
               "generic_gateway": false,
               "protocol_version": null,
               "latency_ms": null,
-              "probed_at": "2026-12-25T23:01:28Z",
+              "probed_at": "2026-12-26T06:04:17Z",
               "error": "blocked: address is not public"
             },
             "stale": false,
@@ -3756,7 +3756,7 @@
           "attio"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=attio&limit=50",
-        "fetched_at": "2026-12-25T23:00:05Z",
+        "fetched_at": "2026-12-26T06:03:02Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -3774,17 +3774,17 @@
         "description": "Attio MCP server for Claude, ChatGPT and Cursor: people, companies and deals read beside your ad accounts. Read-only, hosted by Sprites.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/sprites-ai/attio-mcp-server",
-        "fetched_at": "2026-12-25T23:00:31Z",
+        "fetched_at": "2026-12-26T06:03:25Z",
         "error": null
       },
       "liveness": {
         "url": "https://attio.com",
         "status_code": 200,
-        "latency_ms": 302,
+        "latency_ms": 357,
         "reachable": true,
         "responded": true,
         "final_url": "https://attio.com",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -3836,7 +3836,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 20d ago"
+            "detail": "committed 21d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -3850,7 +3850,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:05Z"
+      "last_fetched": "2026-12-26T06:03:02Z"
     },
     {
       "app": {
@@ -3887,8 +3887,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 876,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 934,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -3975,7 +3975,7 @@
           "twenty"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=twenty&limit=50",
-        "fetched_at": "2026-12-25T23:00:05Z",
+        "fetched_at": "2026-12-26T06:03:02Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -3993,17 +3993,17 @@
         "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/m190/usefulapi-mcp",
-        "fetched_at": "2026-12-25T23:00:32Z",
+        "fetched_at": "2026-12-26T06:03:25Z",
         "error": null
       },
       "liveness": {
         "url": "https://twenty.com",
         "status_code": 200,
-        "latency_ms": 161,
+        "latency_ms": 95,
         "reachable": true,
         "responded": true,
         "final_url": "https://twenty.com",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [],
@@ -4055,7 +4055,7 @@
       "tools_count": 10,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:05Z"
+      "last_fetched": "2026-12-26T06:03:02Z"
     },
     {
       "app": {
@@ -4072,7 +4072,7 @@
           "podio"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=podio&limit=50",
-        "fetched_at": "2026-12-25T23:00:05Z",
+        "fetched_at": "2026-12-26T06:03:02Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -4096,11 +4096,11 @@
       "liveness": {
         "url": "https://podio.com",
         "status_code": 200,
-        "latency_ms": 1009,
+        "latency_ms": 499,
         "reachable": true,
         "responded": true,
         "final_url": "https://podio.com",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [],
@@ -4145,7 +4145,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:05Z"
+      "last_fetched": "2026-12-26T06:03:02Z"
     },
     {
       "app": {
@@ -4182,8 +4182,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 275,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 245,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -4994,7 +4994,7 @@
           "zoho"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=zoho+crm&limit=50",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -5012,17 +5012,17 @@
         "description": "AI-native CRM MCP server for startups: find new customers, see each customer's full history, and update deals, contacts, leads, and tasks from Claude, ChatGPT, Codex, Cursor, or any MCP client. Remote Streamable HTTP server with OAuth for F",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/fixture-inc/fixture-mcp",
-        "fetched_at": "2026-12-25T23:00:32Z",
+        "fetched_at": "2026-12-26T06:03:26Z",
         "error": null
       },
       "liveness": {
         "url": "https://zoho.com/crm",
         "status_code": 200,
-        "latency_ms": 356,
+        "latency_ms": 594,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.zoho.com/crm/",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -5064,7 +5064,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 3d ago"
+            "detail": "committed 4d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -5085,7 +5085,7 @@
       "tools_count": 199,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:06Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -5122,8 +5122,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 323,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 803,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -5219,7 +5219,7 @@
           "close"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=close&limit=50",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -5237,17 +5237,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/henryspatialanalysis/wtm.api",
-        "fetched_at": "2026-12-25T23:00:33Z",
+        "fetched_at": "2026-12-26T06:03:26Z",
         "error": null
       },
       "liveness": {
         "url": "https://close.com",
         "status_code": 200,
-        "latency_ms": 179,
+        "latency_ms": 218,
         "reachable": true,
         "responded": true,
         "final_url": "https://close.com",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [],
@@ -5299,7 +5299,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:06Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -5337,8 +5337,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 714,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 211,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -5403,7 +5403,7 @@
           "copper"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=copper&limit=50",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -5421,17 +5421,17 @@
         "description": "CopperPilot in your terminal: a thin, open-source client for CopperPilot electronics design agent, the best AI for PCB Design.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/CopperPilot/copper-pilot-cli",
-        "fetched_at": "2026-12-25T23:00:33Z",
+        "fetched_at": "2026-12-26T06:03:27Z",
         "error": null
       },
       "liveness": {
         "url": "https://copper.com",
         "status_code": 200,
-        "latency_ms": 521,
+        "latency_ms": 241,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.copper.com/",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -5473,7 +5473,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 1d ago"
+            "detail": "committed 2d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -5494,7 +5494,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:06Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -5511,7 +5511,7 @@
           "dealcloud"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=dealcloud&limit=50",
-        "fetched_at": "2026-12-25T23:00:06Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -5535,11 +5535,11 @@
       "liveness": {
         "url": "https://api.docs.dealcloud.com",
         "status_code": 200,
-        "latency_ms": 239,
+        "latency_ms": 40,
         "reachable": true,
         "responded": true,
         "final_url": "https://api.docs.dealcloud.com",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [],
@@ -5584,7 +5584,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:06Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -5621,8 +5621,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 350,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 273,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -5762,7 +5762,7 @@
           "zendesk"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=zendesk&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -5780,17 +5780,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:00:34Z",
+        "fetched_at": "2026-12-26T06:03:28Z",
         "error": null
       },
       "liveness": {
         "url": "https://zendesk.com",
         "status_code": 200,
-        "latency_ms": 264,
+        "latency_ms": 204,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.zendesk.com/",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -5853,7 +5853,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -5890,8 +5890,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 700,
-              "probed_at": "2026-12-25T23:01:29Z",
+              "latency_ms": 557,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -6022,7 +6022,7 @@
           "intercom"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=intercom&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -6040,17 +6040,17 @@
         "description": "Two-way communication bridge between Claude Code sessions using the Channels API",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/MuhammadTalhaMT/claude-intercom",
-        "fetched_at": "2026-12-25T23:00:35Z",
+        "fetched_at": "2026-12-26T06:03:28Z",
         "error": null
       },
       "liveness": {
         "url": "https://intercom.com",
         "status_code": 200,
-        "latency_ms": 986,
+        "latency_ms": 476,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.intercom.com/",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -6133,7 +6133,7 @@
       "tools_count": 10,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -6246,8 +6246,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 2090,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 1774,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -6301,7 +6301,7 @@
           "freshdesk"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=freshdesk&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -6319,17 +6319,17 @@
         "description": "MCP server for Freshdesk — tickets, contacts, companies, agents, groups, knowledge base, SLA policies",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/WYRE-AI/freshdesk-mcp",
-        "fetched_at": "2026-12-25T23:00:36Z",
+        "fetched_at": "2026-12-26T06:03:29Z",
         "error": null
       },
       "liveness": {
         "url": "https://freshdesk.com",
         "status_code": 200,
-        "latency_ms": 302,
+        "latency_ms": 201,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.freshworks.com/freshdesk/",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [
@@ -6978,12 +6978,12 @@
           "agricultural_commodity_brief",
           "environmental_risk"
         ],
-        "fetched_at": "2026-12-25T23:01:31Z"
+        "fetched_at": "2026-12-26T06:04:20Z"
       },
       "tools_count": 10,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -7028,8 +7028,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 932,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 671,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -7041,7 +7041,7 @@
           "front"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=front&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -7065,11 +7065,11 @@
       "liveness": {
         "url": "https://front.com",
         "status_code": 200,
-        "latency_ms": 237,
+        "latency_ms": 234,
         "reachable": true,
         "responded": true,
         "final_url": "https://front.com",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null
       },
       "packages": [],
@@ -7243,12 +7243,12 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:30Z"
+        "fetched_at": "2026-12-26T06:04:19Z"
       },
       "tools_count": 7,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -7285,8 +7285,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 740,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 523,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -7352,7 +7352,7 @@
           "usepylon"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=pylon&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -7366,21 +7366,21 @@
         "license": "MIT",
         "language": "TypeScript",
         "archived": false,
-        "pushed_at": "2026-12-23T18:11:42Z",
+        "pushed_at": "2026-12-26T04:55:49Z",
         "description": "MCP server for Pylon customer support platform",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/JustinBeckwith/pylon-mcp",
-        "fetched_at": "2026-12-25T23:00:36Z",
+        "fetched_at": "2026-12-26T06:03:30Z",
         "error": null
       },
       "liveness": {
         "url": "https://usepylon.com",
         "status_code": 200,
-        "latency_ms": 383,
+        "latency_ms": 407,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.usepylon.com/",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [
@@ -7422,7 +7422,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 2d ago"
+            "detail": "committed 0d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -7443,7 +7443,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -7480,8 +7480,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 354,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 190,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -7493,7 +7493,7 @@
           "liveagent"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=liveagent&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:03Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -7511,17 +7511,17 @@
         "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/m190/usefulapi-mcp",
-        "fetched_at": "2026-12-25T23:00:37Z",
+        "fetched_at": "2026-12-26T06:03:30Z",
         "error": null
       },
       "liveness": {
         "url": "https://liveagent.com",
         "status_code": 200,
-        "latency_ms": 367,
+        "latency_ms": 500,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.liveagent.com/",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [],
@@ -7573,7 +7573,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:03Z"
     },
     {
       "app": {
@@ -7610,8 +7610,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 413,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 318,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -7741,7 +7741,7 @@
           "plain"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=plain&limit=50",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -7759,17 +7759,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/bwalvoord/gumball",
-        "fetched_at": "2026-12-25T23:00:37Z",
+        "fetched_at": "2026-12-26T06:03:31Z",
         "error": null
       },
       "liveness": {
         "url": "https://plain.com",
         "status_code": 200,
-        "latency_ms": 163,
+        "latency_ms": 212,
         "reachable": true,
         "responded": true,
         "final_url": "https://plain.com",
-        "fetched_at": "2026-12-25T23:00:07Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [
@@ -7832,7 +7832,7 @@
       "tools_count": 1,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:07Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -7876,8 +7876,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 502,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 313,
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": null
             },
             "stale": false,
@@ -8354,7 +8354,7 @@
           "scout"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=help+scout&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -8372,17 +8372,17 @@
         "description": "Process Scout by Gami Lab: a Claude plugin that reads your company folder read only and maps your business processes with a coverage score. No code, only instructions for Claude and a read-only connector.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/gamilab-ai/process-scout",
-        "fetched_at": "2026-12-25T23:00:38Z",
+        "fetched_at": "2026-12-26T06:03:31Z",
         "error": null
       },
       "liveness": {
         "url": "https://helpscout.com",
         "status_code": 200,
-        "latency_ms": 303,
+        "latency_ms": 340,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.helpscout.com/",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [],
@@ -8413,7 +8413,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 3d ago"
+            "detail": "committed 4d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -8563,12 +8563,12 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:30Z"
+        "fetched_at": "2026-12-26T06:04:18Z"
       },
       "tools_count": 6,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -8605,8 +8605,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 747,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 642,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -8672,7 +8672,7 @@
           "gorgias"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=gorgias&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -8690,17 +8690,17 @@
         "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/m190/usefulapi-mcp",
-        "fetched_at": "2026-12-25T23:00:39Z",
+        "fetched_at": "2026-12-26T06:03:32Z",
         "error": null
       },
       "liveness": {
         "url": "https://gorgias.com",
         "status_code": 200,
-        "latency_ms": 481,
+        "latency_ms": 250,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.gorgias.com/",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [],
@@ -8752,7 +8752,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -8789,8 +8789,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 691,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 590,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -8867,7 +8867,7 @@
           "gladly"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=gladly&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -8885,17 +8885,17 @@
         "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/m190/usefulapi-mcp",
-        "fetched_at": "2026-12-25T23:00:39Z",
+        "fetched_at": "2026-12-26T06:03:33Z",
         "error": null
       },
       "liveness": {
         "url": "https://gladly.com",
         "status_code": 200,
-        "latency_ms": 315,
+        "latency_ms": 411,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.gladly.ai/",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [],
@@ -8947,7 +8947,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -8985,7 +8985,7 @@
               "generic_gateway": false,
               "protocol_version": null,
               "latency_ms": null,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "probed_at": "2026-12-26T06:04:18Z",
               "error": "blocked: address is not public"
             },
             "stale": false,
@@ -9272,7 +9272,7 @@
           "slack"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=slack&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -9290,17 +9290,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/smithery-ai/mcp-servers",
-        "fetched_at": "2026-12-25T23:00:40Z",
+        "fetched_at": "2026-12-26T06:03:33Z",
         "error": null
       },
       "liveness": {
         "url": "https://slack.com",
         "status_code": 200,
-        "latency_ms": 175,
+        "latency_ms": 239,
         "reachable": true,
         "responded": true,
         "final_url": "https://slack.com",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [
@@ -9366,7 +9366,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -9403,8 +9403,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 537,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 348,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -9561,7 +9561,7 @@
           "twilio"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=twilio&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -9579,17 +9579,17 @@
         "description": "Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal, logistics, and messaging across Brazil, Mexico, Argentina, Colombia, Chile, and Peru. MIT, on npm.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/codespar/mcp-dev-latam",
-        "fetched_at": "2026-12-25T23:00:41Z",
+        "fetched_at": "2026-12-26T06:03:34Z",
         "error": null
       },
       "liveness": {
         "url": "https://twilio.com",
         "status_code": 200,
-        "latency_ms": 512,
+        "latency_ms": 365,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.twilio.com/en-us",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [
@@ -9672,7 +9672,7 @@
       "tools_count": 53,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -9785,8 +9785,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 1156,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 1842,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -9885,7 +9885,7 @@
           "zoho"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=zoho+cliq&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -9903,17 +9903,17 @@
         "description": "Self-hosted MCP server for secure AI access to Zoho CRM data.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/devart-ai-connectivity/devart-mcp-server-zoho-crm",
-        "fetched_at": "2026-12-25T23:00:41Z",
+        "fetched_at": "2026-12-26T06:03:34Z",
         "error": null
       },
       "liveness": {
         "url": "https://zoho.com/cliq",
         "status_code": 200,
-        "latency_ms": 513,
+        "latency_ms": 463,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.zoho.com/cliq/",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [
@@ -10499,12 +10499,12 @@
           "agricultural_commodity_brief",
           "environmental_risk"
         ],
-        "fetched_at": "2026-12-25T23:01:33Z"
+        "fetched_at": "2026-12-26T06:04:21Z"
       },
       "tools_count": 10,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -10555,42 +10555,21 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 1255,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 512,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
             "last_seen": null
-          },
-          {
-            "name": "io.github.guidance-ai/guidance-lark-mcp",
-            "namespace": "io.github.guidance-ai",
-            "path": "guidance-lark-mcp",
-            "title": "",
-            "description": "Validate and test llguidance grammars with batch testing and documentation",
-            "version": "0.1.2",
-            "repository_url": "https://github.com/guidance-ai/guidance-lark-mcp",
-            "website_url": null,
-            "remote_urls": [],
-            "packages": [
-              "pypi:guidance-lark-mcp"
-            ],
-            "is_latest": true,
-            "published_at": "2026-03-06T02:15:58.850768Z",
-            "namespace_matches_vendor": false,
-            "classification": "community",
-            "probe": null,
-            "stale": false,
-            "last_seen": null
           }
         ],
-        "matched": 2,
+        "matched": 1,
         "queries": [
           "lark",
           "larksuite"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=lark&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -10614,11 +10593,11 @@
       "liveness": {
         "url": "https://open.larksuite.com",
         "status_code": 200,
-        "latency_ms": 278,
+        "latency_ms": 472,
         "reachable": true,
         "responded": true,
         "final_url": "https://open.larksuite.com",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [
@@ -10660,7 +10639,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 0.35,
-            "detail": "committed 294d ago"
+            "detail": "committed 295d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -10669,7 +10648,7 @@
           }
         }
       },
-      "repo_url_hint": "https://github.com/guidance-ai/guidance-lark-mcp",
+      "repo_url_hint": null,
       "mcp_detail": {
         "protocol_version": "2025-06-18",
         "server_info": {
@@ -11480,12 +11459,12 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:32Z"
+        "fetched_at": "2026-12-26T06:04:19Z"
       },
       "tools_count": 13,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -11502,7 +11481,7 @@
           "pumble"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=pumble&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -11526,11 +11505,11 @@
       "liveness": {
         "url": "https://pumble.com",
         "status_code": 200,
-        "latency_ms": 398,
+        "latency_ms": 151,
         "reachable": true,
         "responded": true,
         "final_url": "https://pumble.com",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [],
@@ -11575,7 +11554,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -11623,8 +11602,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 815,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 313,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -11925,7 +11904,7 @@
           "discord"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=discord&limit=50",
-        "fetched_at": "2026-12-25T23:00:08Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -11943,17 +11922,17 @@
         "description": "Implement Discord MCP server enabling AI assistants to interact with the Discord platform.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Danushkumar-V/mcp-discord",
-        "fetched_at": "2026-12-25T23:00:43Z",
+        "fetched_at": "2026-12-26T06:03:35Z",
         "error": null
       },
       "liveness": {
         "url": "https://discord.com",
         "status_code": 200,
-        "latency_ms": 249,
+        "latency_ms": 61,
         "reachable": true,
         "responded": true,
         "final_url": "https://discord.com",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null
       },
       "packages": [
@@ -11995,7 +11974,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 0.15,
-            "detail": "committed 467d ago"
+            "detail": "committed 468d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -12295,12 +12274,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:31Z"
+        "fetched_at": "2026-12-26T06:04:19Z"
       },
       "tools_count": 10,
       "auth_gated": false,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:08Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -12348,8 +12327,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 812,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 167,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -12777,7 +12756,7 @@
             "path": "telegram-reader",
             "title": "Unofficial Telegram Reader",
             "description": "Unofficial read-only Telegram MCP server for your own account.",
-            "version": "1.10.1",
+            "version": "1.10.2",
             "repository_url": "https://github.com/AirVetra/telegram-reader",
             "website_url": null,
             "remote_urls": [],
@@ -12785,7 +12764,7 @@
               "pypi:telegram-reader"
             ],
             "is_latest": true,
-            "published_at": "2026-12-25T21:22:21.094408Z",
+            "published_at": "2026-12-25T23:48:33.837455Z",
             "namespace_matches_vendor": false,
             "classification": "community",
             "probe": null,
@@ -12798,7 +12777,7 @@
           "telegram"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=telegram&limit=50",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:04Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -12816,17 +12795,17 @@
         "description": "AwrAIter MCP server for Telegram: connection guide, reference for all 25 tools, and examples. Read analytics, draft from your own sources, plan and schedule posts for the channels you administer — no userbot.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/MediaZione/AwrAiter",
-        "fetched_at": "2026-12-25T23:00:43Z",
+        "fetched_at": "2026-12-26T06:03:36Z",
         "error": null
       },
       "liveness": {
         "url": "https://core.telegram.org",
         "status_code": 200,
-        "latency_ms": 605,
+        "latency_ms": 316,
         "reachable": true,
         "responded": true,
         "final_url": "https://core.telegram.org",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [
@@ -13188,12 +13167,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:32Z"
+        "fetched_at": "2026-12-26T06:04:19Z"
       },
       "tools_count": 10,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:09Z"
+      "last_fetched": "2026-12-26T06:03:04Z"
     },
     {
       "app": {
@@ -13230,8 +13209,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 590,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 412,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -13299,7 +13278,7 @@
           "facebook"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=whatsapp+business&limit=50",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -13317,17 +13296,17 @@
         "description": "Let your AI agents reach you by WhatsApp, SMS or phone call.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/breakpassai/breakpass-plugin",
-        "fetched_at": "2026-12-25T23:00:44Z",
+        "fetched_at": "2026-12-26T06:03:36Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.facebook.com/docs/whatsapp",
         "status_code": 200,
-        "latency_ms": 2451,
+        "latency_ms": 2228,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [
@@ -13400,7 +13379,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:09Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -13459,8 +13438,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 211,
-              "probed_at": "2026-12-25T23:01:30Z",
+              "latency_ms": 244,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -13504,7 +13483,7 @@
           "aircall"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=aircall&limit=50",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -13522,17 +13501,17 @@
         "description": "Unofficial MCP server for Aircall cloud phones: callbacks, SMS and WhatsApp, call tags and notes. Read-only by default.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/asifrana-com/aircall-actions-mcp",
-        "fetched_at": "2026-12-25T23:00:45Z",
+        "fetched_at": "2026-12-26T06:03:37Z",
         "error": null
       },
       "liveness": {
         "url": "https://aircall.io",
         "status_code": 200,
-        "latency_ms": 238,
+        "latency_ms": 167,
         "reachable": true,
         "responded": true,
         "final_url": "https://aircall.io",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [
@@ -13574,7 +13553,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 5d ago"
+            "detail": "committed 6d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -13595,7 +13574,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:09Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -13632,8 +13611,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 334,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 253,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -13685,7 +13664,7 @@
           "vonage"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=vonage&limit=50",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -13703,17 +13682,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:00:45Z",
+        "fetched_at": "2026-12-26T06:03:38Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.vonage.com",
         "status_code": 200,
-        "latency_ms": 703,
+        "latency_ms": 534,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.vonage.com/en/home",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [],
@@ -13765,7 +13744,7 @@
       "tools_count": 7,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:09Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -13802,8 +13781,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 119,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 329,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -14506,7 +14485,7 @@
           "google"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=google+ads&limit=50",
-        "fetched_at": "2026-12-25T23:00:09Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -14524,17 +14503,17 @@
         "description": "Google Maps MCP server: places, verified emails and reviews from Claude, ChatGPT, Cursor or any MCP client. No Google API key.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/openscraper-ai/openscraper-google-maps-mcp",
-        "fetched_at": "2026-12-25T23:00:46Z",
+        "fetched_at": "2026-12-26T06:03:38Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.google.com/google-ads",
         "status_code": 200,
-        "latency_ms": 1126,
+        "latency_ms": 273,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.google.com/google-ads",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [],
@@ -14586,7 +14565,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:09Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -14623,8 +14602,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 447,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 279,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -14927,7 +14906,7 @@
           "facebook"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=meta+ads&limit=50",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -14945,17 +14924,17 @@
         "description": "Homo Universalis — Zero-Dependency Cryptographic Know-Your-Agent (KYA), EU CRA & Ephemeris Oracle (3 Live A2A v1.0 & MCP Servers · 0 Floats) · OpenSSF GOLD #16118 · UN DPGA GID0094926",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/David-Porto-Baraldes/Viveka_Web",
-        "fetched_at": "2026-12-25T23:00:47Z",
+        "fetched_at": "2026-12-26T06:03:39Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.facebook.com/docs/marketing-apis",
         "status_code": 200,
-        "latency_ms": 4167,
+        "latency_ms": 4144,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -15018,7 +14997,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:10Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -15066,8 +15045,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 741,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 174,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -15709,7 +15688,7 @@
           "microsoft"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=linkedin+ads&limit=50",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -15727,17 +15706,17 @@
         "description": "HAPI MCP Server 😁 - Adopt MCP without rewriting your backend (Brownfield). Start from scratch with an API-First and AI-Ready approach (Greenfield).",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/la-rebelion/hapimcp",
-        "fetched_at": "2026-12-25T23:00:48Z",
+        "fetched_at": "2026-12-26T06:03:39Z",
         "error": null
       },
       "liveness": {
         "url": "https://learn.microsoft.com/linkedin/marketing",
         "status_code": 200,
-        "latency_ms": 436,
+        "latency_ms": 337,
         "reachable": true,
         "responded": true,
         "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [
@@ -15789,7 +15768,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 0.6,
-            "detail": "committed 123d ago"
+            "detail": "committed 124d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -16089,12 +16068,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:32Z"
+        "fetched_at": "2026-12-26T06:04:19Z"
       },
       "tools_count": 10,
       "auth_gated": false,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:10Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -16131,8 +16110,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 436,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 142,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -16222,7 +16201,7 @@
           "stoplight"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=gohighlevel&limit=50",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -16240,22 +16219,22 @@
         "description": "MakeBox MCP connector and skills for GoHighLevel in Codex and Claude Code",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/russol07/makebox-gohighlevel-plugin",
-        "fetched_at": "2026-12-25T23:00:48Z",
+        "fetched_at": "2026-12-26T06:03:40Z",
         "error": null
       },
       "liveness": {
         "url": "https://highlevel.stoplight.io",
-        "status_code": 200,
-        "latency_ms": 205,
-        "reachable": true,
+        "status_code": 403,
+        "latency_ms": 20,
+        "reachable": false,
         "responded": true,
         "final_url": "https://highlevel.stoplight.io",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null
       },
       "packages": [],
       "readiness": {
-        "score": 49,
+        "score": 43,
         "grade": "C",
         "components": {
           "official_mcp": {
@@ -16285,8 +16264,8 @@
           },
           "availability": {
             "weight": 0.12,
-            "score": 1.0,
-            "detail": "site up (HTTP 200)"
+            "score": 0.5,
+            "detail": "site responded HTTP 403"
           }
         }
       },
@@ -16302,7 +16281,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:10Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -16339,8 +16318,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 224,
-              "probed_at": "2026-12-25T23:01:31Z",
+              "latency_ms": 141,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -16373,7 +16352,7 @@
             "path": "mailchimp-mcp-server",
             "title": "",
             "description": "Mailchimp via MCP: draft, test, and send campaigns; manage audiences and subscribers; pull reports.",
-            "version": "0.7.0",
+            "version": "0.7.1",
             "repository_url": "https://github.com/cyanheads/mailchimp-mcp-server",
             "website_url": null,
             "remote_urls": [],
@@ -16382,7 +16361,7 @@
               "npm:@cyanheads/mailchimp-mcp-server"
             ],
             "is_latest": true,
-            "published_at": "2026-11-21T17:10:22.110524Z",
+            "published_at": "2026-12-26T01:04:47.486244Z",
             "namespace_matches_vendor": false,
             "classification": "community",
             "probe": null,
@@ -16487,7 +16466,7 @@
           "mailchimp"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=mailchimp&limit=50",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -16505,17 +16484,17 @@
         "description": "Mailchimp MCP server for Claude and ChatGPT: hosted, 231 actions for campaigns, audiences, automations and email reports, with changes only after you confirm. Also works in Cursor and Claude Code.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Insightful-Pipe/mailchimp-mcp-server",
-        "fetched_at": "2026-12-25T23:00:49Z",
+        "fetched_at": "2026-12-26T06:03:41Z",
         "error": null
       },
       "liveness": {
         "url": "https://mailchimp.com/developer",
         "status_code": 200,
-        "latency_ms": 326,
+        "latency_ms": 281,
         "reachable": true,
         "responded": true,
         "final_url": "https://mailchimp.com/developer",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [
@@ -16598,7 +16577,7 @@
       "tools_count": 46,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:10Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -16635,8 +16614,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 324,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 175,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -16805,7 +16784,7 @@
           "klaviyo"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=klaviyo&limit=50",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -16823,17 +16802,17 @@
         "description": "Klaviyo MCP server: connect Klaviyo to Claude, ChatGPT, Cursor and Claude Code. Hosted remote MCP for campaigns, flows, lists, segments and performance reports.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Insightful-Pipe/klaviyo-mcp-server",
-        "fetched_at": "2026-12-25T23:00:50Z",
+        "fetched_at": "2026-12-26T06:03:41Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.klaviyo.com",
         "status_code": 200,
-        "latency_ms": 211,
+        "latency_ms": 235,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.klaviyo.com/en",
-        "fetched_at": "2026-12-25T23:00:10Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [
@@ -16896,7 +16875,7 @@
       "tools_count": 46,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:10Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -16934,8 +16913,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 928,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 435,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -16969,7 +16948,7 @@
           "systeme"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=systeme.io&limit=50",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -16987,17 +16966,17 @@
         "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/m190/usefulapi-mcp",
-        "fetched_at": "2026-12-25T23:00:50Z",
+        "fetched_at": "2026-12-26T06:03:42Z",
         "error": null
       },
       "liveness": {
         "url": "https://systeme.io",
         "status_code": 200,
-        "latency_ms": 626,
+        "latency_ms": 666,
         "reachable": true,
         "responded": true,
         "final_url": "https://systeme.io",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [],
@@ -17049,7 +17028,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:11Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -17097,8 +17076,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 386,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 48,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -17527,7 +17506,7 @@
           "pinterest"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=pinterest&limit=50",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:05Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -17545,17 +17524,17 @@
         "description": "Pinterest MCP server: create and schedule image and video pins on your boards, with a title and a destination link, from Claude, ChatGPT or Cursor.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Breakreach/pinterest-mcp",
-        "fetched_at": "2026-12-25T23:00:51Z",
+        "fetched_at": "2026-12-26T06:03:43Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.pinterest.com",
         "status_code": 200,
-        "latency_ms": 403,
+        "latency_ms": 197,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.pinterest.com",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [
@@ -17917,12 +17896,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:33Z"
+        "fetched_at": "2026-12-26T06:04:19Z"
       },
       "tools_count": 10,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:11Z"
+      "last_fetched": "2026-12-26T06:03:05Z"
     },
     {
       "app": {
@@ -17959,8 +17938,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 157,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 78,
+              "probed_at": "2026-12-26T06:04:19Z",
               "error": null
             },
             "stale": false,
@@ -18520,7 +18499,7 @@
           "facebook"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=threads&limit=50",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -18538,17 +18517,17 @@
         "description": "Homo Universalis — Zero-Dependency Cryptographic Know-Your-Agent (KYA), EU CRA & Ephemeris Oracle (3 Live A2A v1.0 & MCP Servers · 0 Floats) · OpenSSF GOLD #16118 · UN DPGA GID0094926",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/David-Porto-Baraldes/Viveka_Web",
-        "fetched_at": "2026-12-25T23:00:52Z",
+        "fetched_at": "2026-12-26T06:03:43Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.facebook.com/docs/threads",
         "status_code": 200,
-        "latency_ms": 845,
+        "latency_ms": 1106,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.facebook.com/documentation/threads",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [
@@ -18621,7 +18600,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:11Z"
+      "last_fetched": "2026-12-26T06:03:06Z"
     },
     {
       "app": {
@@ -18658,8 +18637,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 344,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 405,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -18819,7 +18798,7 @@
           "sendgrid"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=sendgrid&limit=50",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -18837,17 +18816,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:00:52Z",
+        "fetched_at": "2026-12-26T06:03:44Z",
         "error": null
       },
       "liveness": {
         "url": "https://sendgrid.com",
         "status_code": 200,
-        "latency_ms": 558,
+        "latency_ms": 301,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.twilio.com/en-us/sendgrid",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [
@@ -18930,7 +18909,7 @@
       "tools_count": 8,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:11Z"
+      "last_fetched": "2026-12-26T06:03:06Z"
     },
     {
       "app": {
@@ -18978,8 +18957,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 296,
-              "probed_at": "2026-12-25T23:01:32Z",
+              "latency_ms": 677,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -19111,8 +19090,8 @@
             "namespace": "app.netlify.rowlark",
             "path": "shopify-products",
             "title": "Shopify & WooCommerce Products",
-            "description": "Get products, prices and stock from any Shopify or WooCommerce store, or only what changed.",
-            "version": "1.0.0",
+            "description": "Products and stock from any Shopify or WooCommerce store, compared, tracked or ready to import.",
+            "version": "1.2.0",
             "repository_url": null,
             "website_url": "https://rowlark.netlify.app/shopify-products-scraper.html",
             "remote_urls": [
@@ -19120,7 +19099,7 @@
             ],
             "packages": [],
             "is_latest": true,
-            "published_at": "2026-12-25T11:51:41.366371Z",
+            "published_at": "2026-12-26T03:23:53.582785Z",
             "namespace_matches_vendor": false,
             "classification": "community",
             "probe": null,
@@ -19519,36 +19498,15 @@
             "path": "shopify-ebay-product-research",
             "title": "Shopify & eBay Product Scraper & Extractor",
             "description": "Shopify and eBay product scraper & extractor for fast market research. Pulls Shopify products.",
-            "version": "0.1.1",
+            "version": "0.1",
             "repository_url": null,
             "website_url": null,
             "remote_urls": [
               "https://mcp.apify.com?tools=enezli/shopify-ebay-product-research"
             ],
             "packages": [],
-            "is_latest": true,
-            "published_at": "2026-09-28T08:58:20.485534Z",
-            "namespace_matches_vendor": false,
-            "classification": "community",
-            "probe": null,
-            "stale": false,
-            "last_seen": null
-          },
-          {
-            "name": "com.rasareka/shopify",
-            "namespace": "com.rasareka",
-            "path": "shopify",
-            "title": "Shopify Store Intel",
-            "description": "Analyze any Shopify store: catalog, prices, discounts, new products; compare competitor stores.",
-            "version": "1.0.0",
-            "repository_url": null,
-            "website_url": "https://apify.com/rasareka/shopify-mcp",
-            "remote_urls": [
-              "https://rasareka--shopify-mcp.apify.actor/mcp"
-            ],
-            "packages": [],
-            "is_latest": true,
-            "published_at": "2026-11-16T07:21:39.953624Z",
+            "is_latest": false,
+            "published_at": "2026-08-31T16:12:20.773983Z",
             "namespace_matches_vendor": false,
             "classification": "community",
             "probe": null,
@@ -19556,12 +19514,12 @@
             "last_seen": null
           }
         ],
-        "matched": 27,
+        "matched": 26,
         "queries": [
           "shopify"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=shopify&limit=50",
-        "fetched_at": "2026-12-25T23:00:11Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -19579,17 +19537,17 @@
         "description": "Shopify MCP server for Claude, ChatGPT, Cursor, Codex and Gemini. Hosted remote MCP by Sprites: catalogue SEO, pages and posts, approved first.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/sprites-ai/shopify-mcp-server",
-        "fetched_at": "2026-12-25T23:00:53Z",
+        "fetched_at": "2026-12-26T06:03:45Z",
         "error": null
       },
       "liveness": {
         "url": "https://shopify.dev",
         "status_code": 200,
-        "latency_ms": 426,
+        "latency_ms": 132,
         "reachable": true,
         "responded": true,
         "final_url": "https://shopify.dev/docs",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [
@@ -19641,7 +19599,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 20d ago"
+            "detail": "committed 21d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -19941,12 +19899,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:33Z"
+        "fetched_at": "2026-12-26T06:04:20Z"
       },
       "tools_count": 10,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:11Z"
+      "last_fetched": "2026-12-26T06:03:06Z"
     },
     {
       "app": {
@@ -19983,8 +19941,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 1518,
-              "probed_at": "2026-12-25T23:01:33Z",
+              "latency_ms": 1211,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -20406,7 +20364,7 @@
           "woocommerce"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=woocommerce&limit=50",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -20424,17 +20382,17 @@
         "description": "WooCommerce MCP server: connect WooCommerce to Claude, ChatGPT, Cursor and Claude Code. Hosted remote MCP for products, orders, customers, coupons and sales reports.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Insightful-Pipe/woocommerce-mcp-server",
-        "fetched_at": "2026-12-25T23:00:54Z",
+        "fetched_at": "2026-12-26T06:03:45Z",
         "error": null
       },
       "liveness": {
         "url": "https://woocommerce.com/document/woocommerce-rest-api",
         "status_code": 200,
-        "latency_ms": 664,
+        "latency_ms": 460,
         "reachable": true,
         "responded": true,
         "final_url": "https://woocommerce.com/document/woocommerce-rest-api/",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null
       },
       "packages": [
@@ -20517,7 +20475,7 @@
       "tools_count": 46,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:12Z"
+      "last_fetched": "2026-12-26T06:03:06Z"
     },
     {
       "app": {
@@ -20556,8 +20514,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 692,
-              "probed_at": "2026-12-25T23:01:33Z",
+              "latency_ms": 372,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -20622,7 +20580,7 @@
           "bigcommerce"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=bigcommerce&limit=50",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -20640,17 +20598,17 @@
         "description": "MCP server for extracting BigCommerce storefront catalogs, options, brands, and inventory via Apify.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/jvondev/bigcommerce-scraper-mcp",
-        "fetched_at": "2026-12-25T23:00:54Z",
+        "fetched_at": "2026-12-26T06:03:46Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.bigcommerce.com",
         "status_code": 200,
-        "latency_ms": 467,
+        "latency_ms": 824,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [
@@ -20723,7 +20681,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:12Z"
+      "last_fetched": "2026-12-26T06:03:06Z"
     },
     {
       "app": {
@@ -20760,8 +20718,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 802,
-              "probed_at": "2026-12-25T23:01:33Z",
+              "latency_ms": 452,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -21136,7 +21094,7 @@
           "salesforce"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=salesforce+commerce+cloud&limit=50",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:06Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -21154,17 +21112,17 @@
         "description": "MCP Server for interacting with Salesforce instances",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/kodey-ai/salesforce-mcp",
-        "fetched_at": "2026-12-25T23:00:55Z",
+        "fetched_at": "2026-12-26T06:03:47Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.salesforce.com/docs/commerce",
         "status_code": 200,
-        "latency_ms": 2097,
+        "latency_ms": 490,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.salesforce.com/developer-centers/commerce-cloud",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [],
@@ -21216,7 +21174,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:12Z"
+      "last_fetched": "2026-12-26T06:03:06Z"
     },
     {
       "app": {
@@ -21253,8 +21211,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 747,
-              "probed_at": "2026-12-25T23:01:33Z",
+              "latency_ms": 483,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -21607,7 +21565,7 @@
           "adobe"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=magento&limit=50",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -21625,17 +21583,17 @@
         "description": "Magento MCP server: connect Magento to Claude, ChatGPT, Cursor and Claude Code. Hosted remote MCP for products, orders, inventory and sales for Magento 2 and Adobe Commerce.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Insightful-Pipe/magento-mcp-server",
-        "fetched_at": "2026-12-25T23:00:56Z",
+        "fetched_at": "2026-12-26T06:03:47Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.adobe.com/commerce",
         "status_code": 200,
-        "latency_ms": 136,
+        "latency_ms": 148,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.adobe.com/commerce/",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [
@@ -21708,7 +21666,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:12Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -21747,8 +21705,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 1084,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 360,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -21802,7 +21760,7 @@
           "squarespace"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=squarespace&limit=50",
-        "fetched_at": "2026-12-25T23:00:12Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -21820,17 +21778,17 @@
         "description": "MCP server for extracting Squarespace Commerce catalogs, variants, and pricing via Apify.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/jvondev/squarespace-scraper-mcp",
-        "fetched_at": "2026-12-25T23:00:57Z",
+        "fetched_at": "2026-12-26T06:03:48Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.squarespace.com",
         "status_code": 200,
-        "latency_ms": 425,
+        "latency_ms": 191,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.squarespace.com",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [
@@ -21903,7 +21861,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:12Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -21940,8 +21898,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 594,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 110,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -21953,7 +21911,7 @@
           "ecwid"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ecwid&limit=50",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -21971,17 +21929,17 @@
         "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/m190/usefulapi-mcp",
-        "fetched_at": "2026-12-25T23:00:57Z",
+        "fetched_at": "2026-12-26T06:03:48Z",
         "error": null
       },
       "liveness": {
         "url": "https://api-docs.ecwid.com",
         "status_code": 200,
-        "latency_ms": 527,
+        "latency_ms": 340,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.ecwid.com",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [],
@@ -22033,7 +21991,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:13Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -22091,8 +22049,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 423,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 72,
+              "probed_at": "2026-12-26T06:04:20Z",
               "error": null
             },
             "stale": false,
@@ -22104,7 +22062,7 @@
           "gumroad"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=gumroad&limit=50",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -22122,17 +22080,17 @@
         "description": "The Gumroad API v2 from chat: products, files, sales, refunds, licenses, plus niche scans. MCP server.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/marstudio360/gumroad-dna-mcp",
-        "fetched_at": "2026-12-25T23:00:58Z",
+        "fetched_at": "2026-12-26T06:03:49Z",
         "error": null
       },
       "liveness": {
         "url": "https://gumroad.com/api",
         "status_code": 200,
-        "latency_ms": 109,
+        "latency_ms": 53,
         "reachable": true,
         "responded": true,
         "final_url": "https://gumroad.com/api",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [],
@@ -22163,7 +22121,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 0.8,
-            "detail": "committed 57d ago"
+            "detail": "committed 58d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -22184,7 +22142,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:13Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -22232,8 +22190,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 823,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 531,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -22440,7 +22398,7 @@
           "amazon"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=amazon+selling+partner&limit=50",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -22458,17 +22416,17 @@
         "description": "Official MCP server for Amazon Ads by SellerMate — ask your account anything, act with guardrails. Remote, OAuth 2.1, no API keys.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/SellerMate-AI/amazon-ads-mcp",
-        "fetched_at": "2026-12-25T23:00:59Z",
+        "fetched_at": "2026-12-26T06:03:50Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer-docs.amazon.com/sp-api",
         "status_code": 200,
-        "latency_ms": 452,
+        "latency_ms": 483,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer-docs.amazon/sp-api",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -22810,12 +22768,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:35Z"
+        "fetched_at": "2026-12-26T06:04:21Z"
       },
       "tools_count": 10,
       "auth_gated": true,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:13Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -22832,7 +22790,7 @@
           "fanbasis"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=fanbasis&limit=50",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -22856,11 +22814,11 @@
       "liveness": {
         "url": "https://fanbasis.com",
         "status_code": null,
-        "latency_ms": 15008,
+        "latency_ms": 15047,
         "reachable": false,
         "responded": false,
         "final_url": null,
-        "fetched_at": "2026-12-25T23:00:28Z",
+        "fetched_at": "2026-12-26T06:03:22Z",
         "error": "ConnectTimeout: "
       },
       "packages": [],
@@ -22905,7 +22863,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:13Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -22942,8 +22900,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 629,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 350,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -22997,7 +22955,7 @@
           "dataforseo"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=dataforseo&limit=50",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -23015,17 +22973,17 @@
         "description": "DataForSEO MCP server: connect DataForSEO to Claude, ChatGPT, Cursor and Claude Code. Hosted remote MCP for SERP, keyword, backlink and AI search visibility data.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Insightful-Pipe/dataforseo-mcp-server",
-        "fetched_at": "2026-12-25T23:00:59Z",
+        "fetched_at": "2026-12-26T06:03:50Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.dataforseo.com",
         "status_code": 200,
-        "latency_ms": 1137,
+        "latency_ms": 828,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.dataforseo.com/v3/",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -23088,7 +23046,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:13Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -23125,8 +23083,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 869,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 643,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -23246,7 +23204,7 @@
           "se"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=se+ranking&limit=50",
-        "fetched_at": "2026-12-25T23:00:13Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -23270,11 +23228,11 @@
       "liveness": {
         "url": "https://seranking.com/api",
         "status_code": 404,
-        "latency_ms": 1359,
+        "latency_ms": 497,
         "reachable": false,
         "responded": true,
         "final_url": "https://seranking.com/api",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [],
@@ -23326,7 +23284,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:13Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -23363,8 +23321,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 355,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 428,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -23463,7 +23421,7 @@
           "ahrefs"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ahrefs&limit=50",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -23481,17 +23439,17 @@
         "description": "Production-ready MCP servers for 70+ APIs — GitHub, Google, Notion, Jira & more. Generated from OpenAPI specs, tested against live APIs. Works with Claude Desktop, Cursor, Codex & Claude Code.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mcparmory/registry",
-        "fetched_at": "2026-12-25T23:01:00Z",
+        "fetched_at": "2026-12-26T06:03:51Z",
         "error": null
       },
       "liveness": {
         "url": "https://ahrefs.com/api",
         "status_code": 200,
-        "latency_ms": 306,
+        "latency_ms": 74,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.ahrefs.com",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null
       },
       "packages": [
@@ -23554,7 +23512,7 @@
       "tools_count": 11,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:14Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -23591,8 +23549,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 630,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 289,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -23604,7 +23562,7 @@
           "mrscraper"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=mrscraper&limit=50",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:07Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -23622,17 +23580,17 @@
         "description": "Official MrScraper MCP server: Scraper API for HTML, Markdown, and screenshots, web search, and account usage for AI agents.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mrscraper-com/mrscraper-mcp",
-        "fetched_at": "2026-12-25T23:01:01Z",
+        "fetched_at": "2026-12-26T06:03:52Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.mrscraper.com",
         "status_code": 200,
-        "latency_ms": 1288,
+        "latency_ms": 1576,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.mrscraper.com/docs/getting-started/overview",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [],
@@ -23684,7 +23642,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:14Z"
+      "last_fetched": "2026-12-26T06:03:07Z"
     },
     {
       "app": {
@@ -23721,8 +23679,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 374,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 150,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -23776,7 +23734,7 @@
           "apify"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=apify&limit=50",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -23784,27 +23742,27 @@
         "status": "found",
         "full_name": "apify/apify-mcp-server",
         "html_url": "https://github.com/apify/apify-mcp-server",
-        "stars": 22497,
-        "forks": 575,
-        "open_issues": 303,
+        "stars": 22530,
+        "forks": 574,
+        "open_issues": 307,
         "license": "MIT",
         "language": "TypeScript",
         "archived": false,
-        "pushed_at": "2026-12-25T22:33:44Z",
+        "pushed_at": "2026-12-26T05:38:45Z",
         "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/apify/apify-mcp-server",
-        "fetched_at": "2026-12-25T23:01:01Z",
+        "fetched_at": "2026-12-26T06:03:52Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.apify.com",
         "status_code": 200,
-        "latency_ms": 230,
+        "latency_ms": 34,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.apify.com",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [],
@@ -23830,7 +23788,7 @@
           "popularity": {
             "weight": 0.14,
             "score": 1.0,
-            "detail": "★22,497"
+            "detail": "★22,530"
           },
           "maintenance": {
             "weight": 0.16,
@@ -23856,7 +23814,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:14Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -23909,8 +23867,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 2367,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 2877,
+              "probed_at": "2026-12-26T06:04:24Z",
               "error": null
             },
             "stale": false,
@@ -23997,7 +23955,7 @@
           "firecrawl"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=firecrawl&limit=50",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -24015,17 +23973,17 @@
         "description": "Production-ready MCP servers for 70+ APIs — GitHub, Google, Notion, Jira & more. Generated from OpenAPI specs, tested against live APIs. Works with Claude Desktop, Cursor, Codex & Claude Code.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mcparmory/registry",
-        "fetched_at": "2026-12-25T23:01:02Z",
+        "fetched_at": "2026-12-26T06:03:53Z",
         "error": null
       },
       "liveness": {
         "url": "https://firecrawl.dev",
         "status_code": 200,
-        "latency_ms": 594,
+        "latency_ms": 363,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.firecrawl.dev/",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -28158,12 +28116,12 @@
           "Firecrawl"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:38Z"
+        "fetched_at": "2026-12-26T06:04:26Z"
       },
       "tools_count": 41,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:14Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -28201,7 +28159,7 @@
               "generic_gateway": false,
               "protocol_version": null,
               "latency_ms": null,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": "blocked: address is not public"
             },
             "stale": false,
@@ -28299,7 +28257,7 @@
           "bright"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=bright+data&limit=50",
-        "fetched_at": "2026-12-25T23:00:14Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -28317,17 +28275,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/brightdata/brightdata-mcp-sse",
-        "fetched_at": "2026-12-25T23:01:03Z",
+        "fetched_at": "2026-12-26T06:03:53Z",
         "error": null
       },
       "liveness": {
         "url": "https://brightdata.com",
         "status_code": 200,
-        "latency_ms": 278,
+        "latency_ms": 57,
         "reachable": true,
         "responded": true,
         "final_url": "https://brightdata.com",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -28393,7 +28351,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:14Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -28430,8 +28388,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 234,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 140,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -28465,7 +28423,7 @@
           "github"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=sherlock&limit=50",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -28475,25 +28433,25 @@
         "html_url": "https://github.com/jcucci/dotnet-sherlock-mcp",
         "stars": 10,
         "forks": 0,
-        "open_issues": 8,
+        "open_issues": 6,
         "license": "MIT",
         "language": "C#",
         "archived": false,
-        "pushed_at": "2026-12-25T21:11:47Z",
+        "pushed_at": "2026-12-26T02:47:54Z",
         "description": "MCP server that uses reflection to provide LLM's with knowledger about dotnet classes, their members and their signatures",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/jcucci/dotnet-sherlock-mcp",
-        "fetched_at": "2026-12-25T23:01:03Z",
+        "fetched_at": "2026-12-26T06:03:54Z",
         "error": null
       },
       "liveness": {
         "url": "https://github.com/sherlock-project/sherlock",
         "status_code": 200,
-        "latency_ms": 742,
+        "latency_ms": 332,
         "reachable": true,
         "responded": true,
         "final_url": "https://github.com/sherlock-project/sherlock",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [],
@@ -28545,7 +28503,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:15Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -28584,8 +28542,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 412,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 339,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -28695,7 +28653,7 @@
           "waterfall"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=waterfall.io&limit=50",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -28713,17 +28671,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mambalabsdev/mcp-email-waterfall-orchestrator",
-        "fetched_at": "2026-12-25T23:01:04Z",
+        "fetched_at": "2026-12-26T06:03:55Z",
         "error": null
       },
       "liveness": {
         "url": "https://waterfall.io",
         "status_code": 200,
-        "latency_ms": 561,
+        "latency_ms": 313,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.waterfall.io/",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -28785,7 +28743,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 5d ago"
+            "detail": "committed 6d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -28806,7 +28764,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:15Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -28845,8 +28803,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 324,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 379,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -28858,7 +28816,7 @@
           "clay"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=clay&limit=50",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -28876,17 +28834,17 @@
         "description": "MCP server for the Mamba Labs Sequencer Lead Push actor on Apify. Push enriched leads into an Instantly or Smartlead campaign.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mambalabsdev/mcp-clay-to-instantly-smartlead-push",
-        "fetched_at": "2026-12-25T23:01:05Z",
+        "fetched_at": "2026-12-26T06:03:55Z",
         "error": null
       },
       "liveness": {
         "url": "https://clay.com",
         "status_code": 200,
-        "latency_ms": 489,
+        "latency_ms": 269,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.clay.com/",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -28949,7 +28907,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:15Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -28997,8 +28955,8 @@
               ],
               "generic_gateway": true,
               "protocol_version": "2025-06-18",
-              "latency_ms": 597,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 69,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -29495,7 +29453,7 @@
           "github"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=github&limit=50",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -29513,17 +29471,17 @@
         "description": "MCP Server to search individual private Github Repositories",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Hint-Services/obsidian-github-mcp",
-        "fetched_at": "2026-12-25T23:01:05Z",
+        "fetched_at": "2026-12-26T06:03:56Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.github.com/rest",
         "status_code": 200,
-        "latency_ms": 162,
+        "latency_ms": 21,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.github.com/en/rest",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -29885,12 +29843,12 @@
           "AgentAPIGate Read-Only Web & Business Research Tools Guide"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:36Z"
+        "fetched_at": "2026-12-26T06:04:21Z"
       },
       "tools_count": 10,
       "auth_gated": false,
       "generic_gateway": true,
-      "last_fetched": "2026-12-25T23:00:15Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -29907,7 +29865,7 @@
           "vercel"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=vercel&limit=50",
-        "fetched_at": "2026-12-25T23:00:15Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -29931,11 +29889,11 @@
       "liveness": {
         "url": "https://vercel.com/docs/rest-api",
         "status_code": 200,
-        "latency_ms": 157,
+        "latency_ms": 129,
         "reachable": true,
         "responded": true,
         "final_url": "https://vercel.com/docs/rest-api",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null
       },
       "packages": [
@@ -29998,7 +29956,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:15Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -30015,7 +29973,7 @@
           "netlify"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=netlify&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:08Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -30039,11 +29997,11 @@
       "liveness": {
         "url": "https://docs.netlify.com/api",
         "status_code": 200,
-        "latency_ms": 151,
+        "latency_ms": 57,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [],
@@ -30088,7 +30046,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:08Z"
     },
     {
       "app": {
@@ -30157,8 +30115,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 84,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 66,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -30298,7 +30256,7 @@
           "cloudflare"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=cloudflare&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -30306,8 +30264,8 @@
         "status": "found",
         "full_name": "cloudflare/mcp-server-cloudflare",
         "html_url": "https://github.com/cloudflare/mcp-server-cloudflare",
-        "stars": 4553,
-        "forks": 593,
+        "stars": 4555,
+        "forks": 594,
         "open_issues": 67,
         "license": "Apache-2.0",
         "language": "TypeScript",
@@ -30316,17 +30274,17 @@
         "description": "Product specific Cloudflare MCP servers",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/cloudflare/mcp-server-cloudflare",
-        "fetched_at": "2026-12-25T23:01:06Z",
+        "fetched_at": "2026-12-26T06:03:57Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.cloudflare.com/api",
         "status_code": 200,
-        "latency_ms": 88,
+        "latency_ms": 64,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.cloudflare.com/api/",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -30363,7 +30321,7 @@
           "popularity": {
             "weight": 0.14,
             "score": 0.915,
-            "detail": "★4,553"
+            "detail": "★4,555"
           },
           "maintenance": {
             "weight": 0.16,
@@ -30420,12 +30378,12 @@
         "prompts": [
           "workers-prompt-full"
         ],
-        "fetched_at": "2026-12-25T23:01:34Z"
+        "fetched_at": "2026-12-26T06:04:21Z"
       },
       "tools_count": 2,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -30464,8 +30422,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 122,
-              "probed_at": "2026-12-25T23:01:34Z",
+              "latency_ms": 34,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -30646,7 +30604,7 @@
           "supabase"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=supabase&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -30654,9 +30612,9 @@
         "status": "found",
         "full_name": "supabase/mcp",
         "html_url": "https://github.com/supabase/mcp",
-        "stars": 3073,
-        "forks": 485,
-        "open_issues": 134,
+        "stars": 3075,
+        "forks": 486,
+        "open_issues": 132,
         "license": "Apache-2.0",
         "language": "TypeScript",
         "archived": false,
@@ -30664,17 +30622,17 @@
         "description": "Connect Supabase to your AI assistants",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/supabase/mcp",
-        "fetched_at": "2026-12-25T23:01:07Z",
+        "fetched_at": "2026-12-26T06:03:57Z",
         "error": null
       },
       "liveness": {
         "url": "https://supabase.com/docs",
         "status_code": 200,
-        "latency_ms": 276,
+        "latency_ms": 166,
         "reachable": true,
         "responded": true,
         "final_url": "https://supabase.com/docs",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -30721,12 +30679,12 @@
           "popularity": {
             "weight": 0.14,
             "score": 0.872,
-            "detail": "★3,073"
+            "detail": "★3,075"
           },
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 1d ago"
+            "detail": "committed 2d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -30747,7 +30705,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -30933,7 +30891,7 @@
           "neo4j"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=neo4j&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -30941,7 +30899,7 @@
         "status": "found",
         "full_name": "happy-momo/neo4j-kg-mcp",
         "html_url": "https://github.com/happy-momo/neo4j-kg-mcp",
-        "stars": 4,
+        "stars": 5,
         "forks": 0,
         "open_issues": 0,
         "license": "MIT",
@@ -30951,17 +30909,17 @@
         "description": "Neo4j MCP server for Agent-driven knowledge graph extraction. Zero LLM config — your agent (Claude/Cursor/WorkBuddy) extracts entities & relations into Neo4j from PDF, DOCX/DOC, XLSX/XLS, TXT.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/happy-momo/neo4j-kg-mcp",
-        "fetched_at": "2026-12-25T23:01:08Z",
+        "fetched_at": "2026-12-26T06:03:58Z",
         "error": null
       },
       "liveness": {
         "url": "https://neo4j.com/docs/api",
         "status_code": 404,
-        "latency_ms": 707,
+        "latency_ms": 324,
         "reachable": false,
         "responded": true,
         "final_url": "https://neo4j.com/docs/api/",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -30997,7 +30955,7 @@
         }
       ],
       "readiness": {
-        "score": 48,
+        "score": 49,
         "grade": "C",
         "components": {
           "official_mcp": {
@@ -31017,8 +30975,8 @@
           },
           "popularity": {
             "weight": 0.14,
-            "score": 0.175,
-            "detail": "★4"
+            "score": 0.195,
+            "detail": "★5"
           },
           "maintenance": {
             "weight": 0.16,
@@ -31037,7 +30995,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -31074,8 +31032,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 485,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 259,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -31346,7 +31304,7 @@
           "snowflake"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=snowflake&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -31364,17 +31322,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:01:08Z",
+        "fetched_at": "2026-12-26T06:03:58Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.snowflake.com",
         "status_code": 200,
-        "latency_ms": 322,
+        "latency_ms": 127,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.snowflake.com/en/",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -31447,7 +31405,7 @@
       "tools_count": 31,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -31484,8 +31442,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 10100,
-              "probed_at": "2026-12-25T23:01:44Z",
+              "latency_ms": 10033,
+              "probed_at": "2026-12-26T06:04:31Z",
               "error": null
             },
             "stale": false,
@@ -31774,7 +31732,7 @@
           "mongodb"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=mongodb+atlas&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -31792,17 +31750,17 @@
         "description": "MCP server for the INITE AI visibility audit — see how ChatGPT, Claude, Gemini and Perplexity read a website, from inside your agent.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/inite-ai/inite-visibility",
-        "fetched_at": "2026-12-25T23:01:09Z",
+        "fetched_at": "2026-12-26T06:03:59Z",
         "error": null
       },
       "liveness": {
         "url": "https://mongodb.com/docs/atlas/api",
         "status_code": 200,
-        "latency_ms": 1096,
+        "latency_ms": 625,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.mongodb.com/docs/atlas/api/",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -31854,7 +31812,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 22d ago"
+            "detail": "committed 23d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -31875,7 +31833,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -31912,8 +31870,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 615,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 451,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -32043,7 +32001,7 @@
           "datadoghq"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=datadog&limit=50",
-        "fetched_at": "2026-12-25T23:00:16Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -32061,17 +32019,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:01:10Z",
+        "fetched_at": "2026-12-26T06:04:00Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.datadoghq.com/api",
         "status_code": 200,
-        "latency_ms": 303,
+        "latency_ms": 157,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.datadoghq.com/api",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -32144,7 +32102,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:16Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -32210,8 +32168,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 875,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 184,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -32223,7 +32181,7 @@
           "sentry"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=sentry&limit=50",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -32241,17 +32199,17 @@
         "description": "Production-ready MCP servers for 70+ APIs — GitHub, Google, Notion, Jira & more. Generated from OpenAPI specs, tested against live APIs. Works with Claude Desktop, Cursor, Codex & Claude Code.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mcparmory/registry",
-        "fetched_at": "2026-12-25T23:01:10Z",
+        "fetched_at": "2026-12-26T06:04:00Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.sentry.io/api",
         "status_code": 200,
-        "latency_ms": 292,
+        "latency_ms": 416,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.sentry.io/api/",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -32462,12 +32420,12 @@
         ],
         "resources": [],
         "prompts": [],
-        "fetched_at": "2026-12-25T23:01:36Z"
+        "fetched_at": "2026-12-26T06:04:22Z"
       },
       "tools_count": 6,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:17Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -32505,8 +32463,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 51,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 23,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -32729,7 +32687,7 @@
           "notion"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=notion&limit=50",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -32747,17 +32705,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/smithery-ai/mcp-servers",
-        "fetched_at": "2026-12-25T23:01:11Z",
+        "fetched_at": "2026-12-26T06:04:01Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.notion.com",
         "status_code": 200,
-        "latency_ms": 429,
+        "latency_ms": 326,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.notion.com/guides/notion-api/quick-start",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -32830,7 +32788,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:17Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -32867,8 +32825,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 96,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 93,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -33096,7 +33054,7 @@
           "airtable"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=airtable&limit=50",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -33114,17 +33072,17 @@
         "description": "The only MCP Server you need. Connect any MCP host with the tools you use daily through our no-code, secure integration hub.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/waystation-ai/mcp",
-        "fetched_at": "2026-12-25T23:01:12Z",
+        "fetched_at": "2026-12-26T06:04:01Z",
         "error": null
       },
       "liveness": {
         "url": "https://airtable.com/developers",
         "status_code": 200,
-        "latency_ms": 208,
+        "latency_ms": 96,
         "reachable": true,
         "responded": true,
         "final_url": "https://airtable.com/developers/agents",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -33197,7 +33155,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:17Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -33235,8 +33193,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 73,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 55,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -33524,7 +33482,7 @@
           "linear"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=linear&limit=50",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -33542,17 +33500,17 @@
         "description": "Linear CLI and MCP server for AI agents. Issues, projects and documents on your computer, searchable offline, and every write under a permission you set.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/WireCatLabs/linear-cli",
-        "fetched_at": "2026-12-25T23:01:12Z",
+        "fetched_at": "2026-12-26T06:04:02Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.linear.app",
         "status_code": 200,
-        "latency_ms": 278,
+        "latency_ms": 128,
         "reachable": true,
         "responded": true,
         "final_url": "https://linear.app/developers",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null
       },
       "packages": [
@@ -33625,7 +33583,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:17Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -33663,8 +33621,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 329,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 46,
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": null
             },
             "stale": false,
@@ -34005,7 +33963,7 @@
           "atlassian"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=jira&limit=50",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -34023,17 +33981,17 @@
         "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/atlassian/atlassian-mcp-server",
-        "fetched_at": "2026-12-25T23:01:13Z",
+        "fetched_at": "2026-12-26T06:04:03Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.atlassian.com",
         "status_code": 200,
-        "latency_ms": 249,
+        "latency_ms": 112,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.atlassian.com",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -34085,7 +34043,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 3d ago"
+            "detail": "committed 4d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -34106,7 +34064,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:17Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -34143,8 +34101,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 502,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 286,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -34287,7 +34245,7 @@
           "asana"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=asana&limit=50",
-        "fetched_at": "2026-12-25T23:00:17Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -34305,17 +34263,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:01:14Z",
+        "fetched_at": "2026-12-26T06:04:03Z",
         "error": null
       },
       "liveness": {
         "url": "https://developers.asana.com",
         "status_code": 200,
-        "latency_ms": 894,
+        "latency_ms": 94,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.asana.com",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -34388,7 +34346,7 @@
       "tools_count": 11,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:17Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -34431,8 +34389,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 755,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 619,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -34618,7 +34576,7 @@
           "monday"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=monday.com&limit=50",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -34636,17 +34594,17 @@
         "description": "Enable AI agents to work reliably - giving them secure access to structured data, tools to take action, and the context needed to make smart decisions.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mondaycom/mcp",
-        "fetched_at": "2026-12-25T23:01:14Z",
+        "fetched_at": "2026-12-26T06:04:04Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.monday.com",
         "status_code": 200,
-        "latency_ms": 126,
+        "latency_ms": 227,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.monday.com",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -34833,12 +34791,12 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:36Z"
+        "fetched_at": "2026-12-26T06:04:22Z"
       },
       "tools_count": 5,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:18Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -34876,7 +34834,7 @@
               "generic_gateway": false,
               "protocol_version": null,
               "latency_ms": null,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "probed_at": "2026-12-26T06:04:21Z",
               "error": "blocked: address is not public"
             },
             "stale": false,
@@ -35081,7 +35039,7 @@
           "clickup"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=clickup&limit=50",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:09Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -35099,17 +35057,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/skr-cloudify/clickup-mcp-server-new",
-        "fetched_at": "2026-12-25T23:01:15Z",
+        "fetched_at": "2026-12-26T06:04:04Z",
         "error": null
       },
       "liveness": {
         "url": "https://clickup.com/api",
         "status_code": 200,
-        "latency_ms": 163,
+        "latency_ms": 318,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.clickup.com",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -35175,7 +35133,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:18Z"
+      "last_fetched": "2026-12-26T06:03:09Z"
     },
     {
       "app": {
@@ -35212,8 +35170,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 495,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 554,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -35267,7 +35225,7 @@
           "coda"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=coda&limit=50",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -35285,17 +35243,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:01:15Z",
+        "fetched_at": "2026-12-26T06:04:05Z",
         "error": null
       },
       "liveness": {
         "url": "https://coda.io/developers",
         "status_code": 200,
-        "latency_ms": 510,
+        "latency_ms": 630,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.superhuman.com/developers/apis/v1",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -35358,7 +35316,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:18Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -35395,8 +35353,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 333,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 222,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -35429,7 +35387,7 @@
           "smartsheet"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=smartsheet&limit=50",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -35447,17 +35405,17 @@
         "description": "Enterprise MCP server for Resource Management by Smartsheet (10,000ft API). Automate timesheets, project schedules, and team capacity. (Not official/affiliated with Smartsheet, Inc.)",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/christianclaudio/mcp-server-smartsheet-rm",
-        "fetched_at": "2026-12-25T23:01:16Z",
+        "fetched_at": "2026-12-26T06:04:06Z",
         "error": null
       },
       "liveness": {
         "url": "https://smartsheet.com/developers",
         "status_code": 200,
-        "latency_ms": 875,
+        "latency_ms": 618,
         "reachable": true,
         "responded": true,
         "final_url": "https://developers.smartsheet.com/",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -35520,7 +35478,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:18Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -35561,8 +35519,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 141,
-              "probed_at": "2026-12-25T23:01:35Z",
+              "latency_ms": 222,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -35607,7 +35565,7 @@
           "getharvest"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=harvest&limit=50",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -35625,17 +35583,17 @@
         "description": "MCP setup files, agent skills and examples for API Keg",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/doco-studios/apikeg-mcp",
-        "fetched_at": "2026-12-25T23:01:17Z",
+        "fetched_at": "2026-12-26T06:04:06Z",
         "error": null
       },
       "liveness": {
         "url": "https://help.getharvest.com/api-v2",
         "status_code": 200,
-        "latency_ms": 396,
+        "latency_ms": 182,
         "reachable": true,
         "responded": true,
         "final_url": "https://help.getharvest.com/api-v2/",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -35939,12 +35897,12 @@
           "use_harvest_page_structures",
           "use_extract_by_schema"
         ],
-        "fetched_at": "2026-12-25T23:01:36Z"
+        "fetched_at": "2026-12-26T06:04:22Z"
       },
       "tools_count": 3,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:18Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -35981,8 +35939,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 311,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 150,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -36521,7 +36479,7 @@
           "stripe"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=stripe&limit=50",
-        "fetched_at": "2026-12-25T23:00:18Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -36529,8 +36487,8 @@
         "status": "found",
         "full_name": "stripe/ai",
         "html_url": "https://github.com/stripe/ai",
-        "stars": 2167,
-        "forks": 414,
+        "stars": 2169,
+        "forks": 413,
         "open_issues": 45,
         "license": "MIT",
         "language": "JavaScript",
@@ -36539,17 +36497,17 @@
         "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/stripe/agent-toolkit",
-        "fetched_at": "2026-12-25T23:01:18Z",
+        "fetched_at": "2026-12-26T06:04:07Z",
         "error": null
       },
       "liveness": {
         "url": "https://stripe.com/docs/api",
         "status_code": 200,
-        "latency_ms": 745,
+        "latency_ms": 649,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.stripe.com/api",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [
@@ -36606,7 +36564,7 @@
           "popularity": {
             "weight": 0.14,
             "score": 0.834,
-            "detail": "★2,167"
+            "detail": "★2,169"
           },
           "maintenance": {
             "weight": 0.16,
@@ -36632,7 +36590,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:18Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -36701,8 +36659,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 3060,
-              "probed_at": "2026-12-25T23:01:39Z",
+              "latency_ms": 239,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -36735,7 +36693,7 @@
           "plaid"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=plaid&limit=50",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -36753,17 +36711,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mrfentmen/premium-mcps",
-        "fetched_at": "2026-12-25T23:01:19Z",
+        "fetched_at": "2026-12-26T06:04:08Z",
         "error": null
       },
       "liveness": {
         "url": "https://plaid.com/docs",
         "status_code": 200,
-        "latency_ms": 597,
+        "latency_ms": 239,
         "reachable": true,
         "responded": true,
         "final_url": "https://plaid.com/docs/",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -37304,12 +37262,12 @@
           "agricultural_commodity_brief",
           "environmental_risk"
         ],
-        "fetched_at": "2026-12-25T23:01:39Z"
+        "fetched_at": "2026-12-26T06:04:23Z"
       },
       "tools_count": 8,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:19Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -37352,8 +37310,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 483,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 333,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -37549,7 +37507,7 @@
           "github"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=binance&limit=50",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -37567,17 +37525,17 @@
         "description": "Exact liquidation price for Binance USD-M futures, from Binance's own maintenance-margin brackets. Python stdlib, no API key.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/axeautomate1-ui/binance-liquidation-price",
-        "fetched_at": "2026-12-25T23:01:19Z",
+        "fetched_at": "2026-12-26T06:04:08Z",
         "error": null
       },
       "liveness": {
         "url": "https://binance-docs.github.io",
         "status_code": 404,
-        "latency_ms": 103,
+        "latency_ms": 12,
         "reachable": false,
         "responded": true,
         "final_url": "https://binance-docs.github.io",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null
       },
       "packages": [
@@ -37868,12 +37826,12 @@
           "bobai_a2a_card"
         ],
         "prompts": [],
-        "fetched_at": "2026-12-25T23:01:36Z"
+        "fetched_at": "2026-12-26T06:04:22Z"
       },
       "tools_count": 5,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:19Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -37910,8 +37868,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 604,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 318,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -37926,7 +37884,7 @@
           "nmi"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=paygent+connect&limit=50",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -37950,11 +37908,11 @@
       "liveness": {
         "url": "https://nmi.com",
         "status_code": 200,
-        "latency_ms": 414,
+        "latency_ms": 475,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.nmi.com/",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [],
@@ -38006,7 +37964,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:19Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -38049,8 +38007,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 483,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 785,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -38083,7 +38041,7 @@
           "ipayx"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ipayx&limit=50",
-        "fetched_at": "2026-12-25T23:00:19Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -38101,17 +38059,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/iPAYX-Technologies/mcp-fx-audit",
-        "fetched_at": "2026-12-25T23:01:20Z",
+        "fetched_at": "2026-12-26T06:04:09Z",
         "error": null
       },
       "liveness": {
         "url": "https://ipayx.ai/docs",
         "status_code": 200,
-        "latency_ms": 908,
+        "latency_ms": 547,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.ipayx.ai/docs",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [],
@@ -38159,8 +38117,8 @@
           "version": "1.6.2",
           "description": "Forensic FX Audit Engine — Detecting hidden bank fees in real-time",
           "icon": "https://www.ipayx.ai/brand/ipayx-icon-1024.png",
-          "build": "hvujzsdwcoweirroubeh_880f33c9-9fed-48a2-b54a-aab868d0dba1_402",
-          "deployedAt": "2026-12-25T22:59:16.760Z"
+          "build": "hvujzsdwcoweirroubeh_880f33c9-9fed-48a2-b54a-aab868d0dba1_410",
+          "deployedAt": "2026-12-26T06:04:22.709Z"
         },
         "capabilities": [
           "resources",
@@ -38401,12 +38359,12 @@
           "FX Audit Result Card"
         ],
         "prompts": [],
-        "fetched_at": "2026-12-25T23:01:37Z"
+        "fetched_at": "2026-12-26T06:04:23Z"
       },
       "tools_count": 5,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:19Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -38443,8 +38401,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 121,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 60,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -38733,7 +38691,7 @@
           "intuit"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=quickbooks&limit=50",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:10Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -38751,17 +38709,17 @@
         "description": "Self-hosted MCP server for secure AI access to QuickBooks Online accounting data.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/devart-ai-connectivity/devart-mcp-server-quickbooks-online",
-        "fetched_at": "2026-12-25T23:01:21Z",
+        "fetched_at": "2026-12-26T06:04:10Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.intuit.com",
         "status_code": 200,
-        "latency_ms": 1069,
+        "latency_ms": 1011,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.intuit.com/app/developer/homepage",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [],
@@ -38813,7 +38771,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:20Z"
+      "last_fetched": "2026-12-26T06:03:10Z"
     },
     {
       "app": {
@@ -38850,8 +38808,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 97,
-              "probed_at": "2026-12-25T23:01:36Z",
+              "latency_ms": 41,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -39156,7 +39114,7 @@
           "xero"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=xero&limit=50",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -39174,17 +39132,17 @@
         "description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/LancasterAgentic/universalmcp",
-        "fetched_at": "2026-12-25T23:01:21Z",
+        "fetched_at": "2026-12-26T06:04:10Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.xero.com",
         "status_code": 200,
-        "latency_ms": 483,
+        "latency_ms": 165,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.xero.com",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [
@@ -39247,7 +39205,7 @@
       "tools_count": 7,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:20Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -39286,7 +39244,7 @@
           "brex"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=brex&limit=50",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -39304,17 +39262,17 @@
         "description": "MCP server that reads S1000D® BREX (Business Rules Exchange) data modules and checks data modules against them. Not affiliated with ASD.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/shuji-bonji/s1000d-brex-mcp",
-        "fetched_at": "2026-12-25T23:01:22Z",
+        "fetched_at": "2026-12-26T06:04:11Z",
         "error": null
       },
       "liveness": {
         "url": "https://developer.brex.com",
         "status_code": 200,
-        "latency_ms": 374,
+        "latency_ms": 177,
         "reachable": true,
         "responded": true,
         "final_url": "https://developer.brex.com",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [
@@ -39356,7 +39314,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 1.0,
-            "detail": "committed 13d ago"
+            "detail": "committed 14d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -39370,7 +39328,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:20Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -39410,7 +39368,7 @@
           "ramp"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ramp&limit=50",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -39428,17 +39386,17 @@
         "description": "Production-ready MCP servers for 70+ APIs — GitHub, Google, Notion, Jira & more. Generated from OpenAPI specs, tested against live APIs. Works with Claude Desktop, Cursor, Codex & Claude Code.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/mcparmory/registry",
-        "fetched_at": "2026-12-25T23:01:23Z",
+        "fetched_at": "2026-12-26T06:04:12Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.ramp.com",
         "status_code": 200,
-        "latency_ms": 167,
+        "latency_ms": 131,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.ramp.com",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [
@@ -39494,7 +39452,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:20Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -39511,7 +39469,7 @@
           "pitchbook"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=pitchbook&limit=50",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -39535,11 +39493,11 @@
       "liveness": {
         "url": "https://pitchbook.com",
         "status_code": 403,
-        "latency_ms": 133,
+        "latency_ms": 252,
         "reachable": false,
         "responded": true,
         "final_url": "https://pitchbook.com",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [],
@@ -39584,7 +39542,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:20Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -39622,8 +39580,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 662,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 192,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -39726,7 +39684,7 @@
           "google"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=notebooklm&limit=50",
-        "fetched_at": "2026-12-25T23:00:20Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -39744,17 +39702,17 @@
         "description": "Secure NotebookLM MCP Server - Query Google NotebookLM from Claude/AI agents with 17 security hardening layers",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Pantheon-Security/notebooklm-mcp-secure",
-        "fetched_at": "2026-12-25T23:01:23Z",
+        "fetched_at": "2026-12-26T06:04:12Z",
         "error": null
       },
       "liveness": {
         "url": "https://cloud.google.com/gemini",
         "status_code": 200,
-        "latency_ms": 306,
+        "latency_ms": 193,
         "reachable": true,
         "responded": true,
         "final_url": "https://cloud.google.com/gemini",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [
@@ -39827,7 +39785,7 @@
       "tools_count": 43,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:20Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -39880,8 +39838,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 667,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 789,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -39980,7 +39938,7 @@
           "otter"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=otter+ai&limit=50",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -40004,11 +39962,11 @@
       "liveness": {
         "url": "https://help.otter.ai",
         "status_code": 403,
-        "latency_ms": 493,
+        "latency_ms": 238,
         "reachable": false,
         "responded": true,
         "final_url": "https://help.otter.ai/hc/en-us",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [],
@@ -42782,12 +42740,12 @@
           "plan_my_week",
           "science_unit"
         ],
-        "fetched_at": "2026-12-25T23:01:38Z"
+        "fetched_at": "2026-12-26T06:04:27Z"
       },
       "tools_count": 45,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:21Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -42824,8 +42782,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 179,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 51,
+              "probed_at": "2026-12-26T06:04:22Z",
               "error": null
             },
             "stale": false,
@@ -43046,7 +43004,7 @@
           "fathom"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=fathom&limit=50",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -43064,17 +43022,17 @@
         "description": "Spec-led Rust port of REA — reverse-engineering tool provider for agents (MCP/A2A), with evidence-carrying findings and a fail-closed policy gate.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/qompassai/fathom",
-        "fetched_at": "2026-12-25T23:01:24Z",
+        "fetched_at": "2026-12-26T06:04:13Z",
         "error": null
       },
       "liveness": {
         "url": "https://fathom.video",
         "status_code": 200,
-        "latency_ms": 678,
+        "latency_ms": 511,
         "reachable": true,
         "responded": true,
         "final_url": "https://www.fathom.ai/",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [
@@ -43137,7 +43095,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:21Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -43174,8 +43132,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 458,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 364,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -43418,7 +43376,7 @@
           "consensus"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=consensus&limit=50",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -43436,17 +43394,17 @@
         "description": "Official MCP server for the RyeCentral Consensus Score: independent, confidence-rated rye whiskey ratings with citations.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/RyeCentral/ryecentral-consensus-mcp",
-        "fetched_at": "2026-12-25T23:01:25Z",
+        "fetched_at": "2026-12-26T06:04:14Z",
         "error": null
       },
       "liveness": {
         "url": "https://consensus.app",
         "status_code": 200,
-        "latency_ms": 177,
+        "latency_ms": 236,
         "reachable": true,
         "responded": true,
         "final_url": "https://consensus.app",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null
       },
       "packages": [
@@ -43498,7 +43456,7 @@
           "maintenance": {
             "weight": 0.16,
             "score": 0.8,
-            "detail": "committed 60d ago"
+            "detail": "committed 61d ago"
           },
           "availability": {
             "weight": 0.12,
@@ -43519,7 +43477,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:21Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -43536,7 +43494,7 @@
           "reducto"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=reducto&limit=50",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -43560,11 +43518,11 @@
       "liveness": {
         "url": "https://reducto.ai",
         "status_code": 200,
-        "latency_ms": 854,
+        "latency_ms": 750,
         "reachable": true,
         "responded": true,
         "final_url": "https://reducto.ai",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [],
@@ -43609,7 +43567,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:21Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -43648,7 +43606,7 @@
           "devin"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=devin&limit=50",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:11Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -43666,17 +43624,17 @@
         "description": "Anti-poisoning memory store for agents: provenance, versioning, quarantine gate",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Icaro0310/devin-memory",
-        "fetched_at": "2026-12-25T23:01:26Z",
+        "fetched_at": "2026-12-26T06:04:15Z",
         "error": null
       },
       "liveness": {
         "url": "https://docs.devin.ai",
         "status_code": 200,
-        "latency_ms": 733,
+        "latency_ms": 724,
         "reachable": true,
         "responded": true,
         "final_url": "https://docs.devin.ai/get-started/devin-intro",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [
@@ -43732,7 +43690,7 @@
       "tools_count": null,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:21Z"
+      "last_fetched": "2026-12-26T06:03:11Z"
     },
     {
       "app": {
@@ -43777,8 +43735,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-06-18",
-              "latency_ms": 570,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 318,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -43790,7 +43748,7 @@
           "higgsfield"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=higgsfield&limit=50",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -43814,11 +43772,11 @@
       "liveness": {
         "url": "https://higgsfield.ai",
         "status_code": 200,
-        "latency_ms": 128,
+        "latency_ms": 102,
         "reachable": true,
         "responded": true,
         "final_url": "https://higgsfield.ai",
-        "fetched_at": "2026-12-25T23:00:21Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [],
@@ -44027,12 +43985,12 @@
           "news/higgsfield-magi-2-launch-price-per-second"
         ],
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:38Z"
+        "fetched_at": "2026-12-26T06:04:23Z"
       },
       "tools_count": 7,
       "auth_gated": false,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:21Z"
+      "last_fetched": "2026-12-26T06:03:12Z"
     },
     {
       "app": {
@@ -44069,8 +44027,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 159,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 235,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -44267,7 +44225,7 @@
           "github"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=mermaid+cli&limit=50",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -44285,17 +44243,17 @@
         "description": "Official remote MCP servers from Mermaid: setup and documentation",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/Mermaid-Chart/mcp-servers",
-        "fetched_at": "2026-12-25T23:01:26Z",
+        "fetched_at": "2026-12-26T06:04:15Z",
         "error": null
       },
       "liveness": {
         "url": "https://github.com/mermaid-js/mermaid-cli",
         "status_code": 200,
-        "latency_ms": 630,
+        "latency_ms": 353,
         "reachable": true,
         "responded": true,
         "final_url": "https://github.com/mermaid-js/mermaid-cli",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [
@@ -44368,7 +44326,7 @@
       "tools_count": null,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:22Z"
+      "last_fetched": "2026-12-26T06:03:12Z"
     },
     {
       "app": {
@@ -44405,8 +44363,8 @@
               "tool_names": [],
               "generic_gateway": false,
               "protocol_version": null,
-              "latency_ms": 220,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 147,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -45332,7 +45290,7 @@
           "transcriptapi"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=youtube+transcript&limit=50",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -45350,17 +45308,17 @@
         "description": "The fastest YouTube transcript + YouTube search MCP for AI agents. Try for free.",
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/ZeroPointRepo/youtube-mcp",
-        "fetched_at": "2026-12-25T23:01:27Z",
+        "fetched_at": "2026-12-26T06:04:16Z",
         "error": null
       },
       "liveness": {
         "url": "https://transcriptapi.com",
         "status_code": 200,
-        "latency_ms": 117,
+        "latency_ms": 103,
         "reachable": true,
         "responded": true,
         "final_url": "https://transcriptapi.com",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [
@@ -45443,7 +45401,7 @@
       "tools_count": 8,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:22Z"
+      "last_fetched": "2026-12-26T06:03:12Z"
     },
     {
       "app": {
@@ -45484,8 +45442,8 @@
               ],
               "generic_gateway": false,
               "protocol_version": "2025-03-26",
-              "latency_ms": 163,
-              "probed_at": "2026-12-25T23:01:37Z",
+              "latency_ms": 85,
+              "probed_at": "2026-12-26T06:04:23Z",
               "error": null
             },
             "stale": false,
@@ -45613,7 +45571,7 @@
           "grain"
         ],
         "source_url": "https://registry.modelcontextprotocol.io/v0/servers?search=grain&limit=50",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null,
         "empty_cycles": 0
       },
@@ -45631,17 +45589,17 @@
         "description": null,
         "via": "registry_repository",
         "source_url": "https://api.github.com/repos/purplegrain/api",
-        "fetched_at": "2026-12-25T23:01:28Z",
+        "fetched_at": "2026-12-26T06:04:16Z",
         "error": null
       },
       "liveness": {
         "url": "https://grain.com",
         "status_code": 200,
-        "latency_ms": 56,
+        "latency_ms": 26,
         "reachable": true,
         "responded": true,
         "final_url": "https://grain.com",
-        "fetched_at": "2026-12-25T23:00:22Z",
+        "fetched_at": "2026-12-26T06:03:12Z",
         "error": null
       },
       "packages": [
@@ -45792,15 +45750,43 @@
         ],
         "resources": null,
         "prompts": null,
-        "fetched_at": "2026-12-25T23:01:37Z"
+        "fetched_at": "2026-12-26T06:04:23Z"
       },
       "tools_count": 3,
       "auth_gated": true,
       "generic_gateway": false,
-      "last_fetched": "2026-12-25T23:00:22Z"
+      "last_fetched": "2026-12-26T06:03:12Z"
     }
   ],
   "changes": [
+    {
+      "ts": "2026-12-26T06:04:31Z",
+      "app_id": 24,
+      "app": "Lark (Larksuite)",
+      "kind": "servers",
+      "message": "registry servers 2 → 1 (-1)"
+    },
+    {
+      "ts": "2026-12-26T06:04:31Z",
+      "app_id": 34,
+      "app": "GoHighLevel",
+      "kind": "site",
+      "message": "site went down"
+    },
+    {
+      "ts": "2026-12-26T06:04:31Z",
+      "app_id": 41,
+      "app": "Shopify",
+      "kind": "servers",
+      "message": "registry servers 27 → 26 (-1)"
+    },
+    {
+      "ts": "2026-12-26T06:04:31Z",
+      "app_id": 55,
+      "app": "Apify",
+      "kind": "stars",
+      "message": "repo ★ 22,497 → 22,530 (+33)"
+    },
     {
       "ts": "2026-12-25T23:01:44Z",
       "app_id": 14,
@@ -46192,50 +46178,9 @@
       "app": "Apify",
       "kind": "stars",
       "message": "repo ★ 21,781 → 21,848 (+67)"
-    },
-    {
-      "ts": "2026-12-21T15:38:30Z",
-      "app_id": 61,
-      "app": "GitHub",
-      "kind": "servers",
-      "message": "registry servers 22 → 24 (+2)"
-    },
-    {
-      "ts": "2026-12-21T15:38:30Z",
-      "app_id": 73,
-      "app": "Linear",
-      "kind": "servers",
-      "message": "registry servers 14 → 15 (+1)"
-    },
-    {
-      "ts": "2026-12-21T15:38:30Z",
-      "app_id": 87,
-      "app": "Xero",
-      "kind": "servers",
-      "message": "registry servers 12 → 13 (+1)"
-    },
-    {
-      "ts": "2026-12-21T15:38:30Z",
-      "app_id": 99,
-      "app": "YouTube Transcript",
-      "kind": "servers",
-      "message": "registry servers 43 → 44 (+1)"
     }
   ],
   "history": [
-    {
-      "ts": "2026-10-29T22:49:52Z",
-      "official": 13,
-      "community": 73,
-      "none": 14,
-      "servers": 604,
-      "tools": 334,
-      "downloads": 1575880,
-      "stars": 26992,
-      "responding": 100,
-      "reachable": 93,
-      "avg_readiness": 49.2
-    },
     {
       "ts": "2026-10-30T05:56:39Z",
       "official": 13,
@@ -47782,6 +47727,19 @@
       "responding": 99,
       "reachable": 94,
       "avg_readiness": 52.0
+    },
+    {
+      "ts": "2026-12-26T06:04:31Z",
+      "official": 16,
+      "community": 76,
+      "none": 8,
+      "servers": 825,
+      "tools": 564,
+      "downloads": 146499,
+      "stars": 34782,
+      "responding": 99,
+      "reachable": 93,
+      "avg_readiness": 51.9
     }
   ],
   "alerts": [

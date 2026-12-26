@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-26T06:04:31Z",
+    "app_id": 24,
+    "app": "Lark (Larksuite)",
+    "kind": "servers",
+    "message": "registry servers 2 → 1 (-1)"
+  },
+  {
+    "ts": "2026-12-26T06:04:31Z",
+    "app_id": 34,
+    "app": "GoHighLevel",
+    "kind": "site",
+    "message": "site went down"
+  },
+  {
+    "ts": "2026-12-26T06:04:31Z",
+    "app_id": 41,
+    "app": "Shopify",
+    "kind": "servers",
+    "message": "registry servers 27 → 26 (-1)"
+  },
+  {
+    "ts": "2026-12-26T06:04:31Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,497 → 22,530 (+33)"
+  },
+  {
     "ts": "2026-12-25T23:01:44Z",
     "app_id": 14,
     "app": "Front",
@@ -1370,33 +1398,5 @@
     "app": "Stripe",
     "kind": "servers",
     "message": "registry servers 19 → 21 (+2)"
-  },
-  {
-    "ts": "2026-12-10T22:57:26Z",
-    "app_id": 86,
-    "app": "QuickBooks",
-    "kind": "servers",
-    "message": "registry servers 13 → 14 (+1)"
-  },
-  {
-    "ts": "2026-12-10T22:57:26Z",
-    "app_id": 87,
-    "app": "Xero",
-    "kind": "servers",
-    "message": "registry servers 11 → 13 (+2)"
-  },
-  {
-    "ts": "2026-12-10T22:57:26Z",
-    "app_id": 87,
-    "app": "Xero",
-    "kind": "stars",
-    "message": "repo ★ 96 → 0 (-96)"
-  },
-  {
-    "ts": "2026-12-10T22:57:26Z",
-    "app_id": 98,
-    "app": "Mermaid CLI",
-    "kind": "servers",
-    "message": "registry servers 8 → 9 (+1)"
   }
 ]
