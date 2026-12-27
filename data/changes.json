@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-27T05:55:09Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 39 → 40 (+1)"
+  },
+  {
+    "ts": "2026-12-27T05:55:09Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 24 → 25 (+1)"
+  },
+  {
+    "ts": "2026-12-27T05:55:09Z",
+    "app_id": 21,
+    "app": "Slack",
+    "kind": "servers",
+    "message": "registry servers 14 → 15 (+1)"
+  },
+  {
+    "ts": "2026-12-27T05:55:09Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 21 → 22 (+1)"
+  },
+  {
+    "ts": "2026-12-27T05:55:09Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,632 → 22,658 (+26)"
+  },
+  {
     "ts": "2026-12-26T21:58:47Z",
     "app_id": 7,
     "app": "Zoho CRM",
@@ -1363,40 +1398,5 @@
     "app": "Clay",
     "kind": "servers",
     "message": "registry servers 3 → 2 (-1)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 97,
-    "app": "higgsfield",
-    "kind": "tools",
-    "message": "live tools 7 → 0"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 39 → 41 (+2)"
-  },
-  {
-    "ts": "2026-12-11T15:17:43Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 20 → 19 (-1)"
-  },
-  {
-    "ts": "2026-12-11T15:17:43Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 27 → 26 (-1)"
-  },
-  {
-    "ts": "2026-12-11T15:17:43Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 20,252 → 20,357 (+105)"
   }
 ]
