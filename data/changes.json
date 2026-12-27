@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-27T13:30:07Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,658 → 22,701 (+43)"
+  },
+  {
+    "ts": "2026-12-27T13:30:07Z",
+    "app_id": 99,
+    "app": "YouTube Transcript",
+    "kind": "servers",
+    "message": "registry servers 44 → 45 (+1)"
+  },
+  {
     "ts": "2026-12-27T05:55:09Z",
     "app_id": 7,
     "app": "Zoho CRM",
@@ -1384,19 +1398,5 @@
     "app": "Salesforce Commerce Cloud",
     "kind": "site",
     "message": "site came up"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 20,357 → 20,446 (+89)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 60,
-    "app": "Clay",
-    "kind": "servers",
-    "message": "registry servers 3 → 2 (-1)"
   }
 ]
