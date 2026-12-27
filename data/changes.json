@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-27T22:24:27Z",
+    "app_id": 7,
+    "app": "Zoho CRM",
+    "kind": "servers",
+    "message": "registry servers 40 → 39 (-1)"
+  },
+  {
+    "ts": "2026-12-27T22:24:27Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,701 → 22,768 (+67)"
+  },
+  {
+    "ts": "2026-12-27T22:24:27Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 26 → 27 (+1)"
+  },
+  {
+    "ts": "2026-12-27T22:24:27Z",
+    "app_id": 94,
+    "app": "Consensus",
+    "kind": "servers",
+    "message": "registry servers 13 → 14 (+1)"
+  },
+  {
     "ts": "2026-12-27T13:30:07Z",
     "app_id": 55,
     "app": "Apify",
@@ -1370,33 +1398,5 @@
     "app": "Help Scout",
     "kind": "servers",
     "message": "registry servers 19 → 18 (-1)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 27,
-    "app": "Telegram",
-    "kind": "servers",
-    "message": "registry servers 19 → 18 (-1)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 27 → 25 (-2)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 26 → 25 (-1)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 44,
-    "app": "Salesforce Commerce Cloud",
-    "kind": "site",
-    "message": "site came up"
   }
 ]
