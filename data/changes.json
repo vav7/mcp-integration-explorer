@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-28T06:50:07Z",
+    "app_id": 26,
+    "app": "Discord",
+    "kind": "servers",
+    "message": "registry servers 14 → 15 (+1)"
+  },
+  {
+    "ts": "2026-12-28T06:50:07Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,768 → 22,811 (+43)"
+  },
+  {
+    "ts": "2026-12-28T06:50:07Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 14 → 15 (+1)"
+  },
+  {
     "ts": "2026-12-27T22:24:27Z",
     "app_id": 7,
     "app": "Zoho CRM",
@@ -1377,26 +1398,5 @@
     "app": "Datadog",
     "kind": "stars",
     "message": "repo ★ 33 → 0 (-33)"
-  },
-  {
-    "ts": "2026-12-13T04:35:41Z",
-    "app_id": 79,
-    "app": "Smartsheet",
-    "kind": "site",
-    "message": "site went down"
-  },
-  {
-    "ts": "2026-12-13T04:35:41Z",
-    "app_id": 86,
-    "app": "QuickBooks",
-    "kind": "servers",
-    "message": "registry servers 14 → 15 (+1)"
-  },
-  {
-    "ts": "2026-12-12T09:42:20Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 19 → 18 (-1)"
   }
 ]
