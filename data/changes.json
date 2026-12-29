@@ -1,5 +1,54 @@
 [
   {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 42,
+    "app": "WooCommerce",
+    "kind": "servers",
+    "message": "registry servers 19 → 20 (+1)"
+  },
+  {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 22,997 → 23,080 (+83)"
+  },
+  {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 64,
+    "app": "Cloudflare",
+    "kind": "servers",
+    "message": "registry servers 8 → 9 (+1)"
+  },
+  {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 66,
+    "app": "Neo4j",
+    "kind": "servers",
+    "message": "registry servers 8 → 9 (+1)"
+  },
+  {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 66,
+    "app": "Neo4j",
+    "kind": "stars",
+    "message": "repo ★ 5 → 0 (-5)"
+  },
+  {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 74,
+    "app": "Jira",
+    "kind": "servers",
+    "message": "registry servers 16 → 15 (-1)"
+  },
+  {
+    "ts": "2026-12-29T20:04:46Z",
+    "app_id": 81,
+    "app": "Stripe",
+    "kind": "servers",
+    "message": "registry servers 28 → 29 (+1)"
+  },
+  {
     "ts": "2026-12-29T07:18:33Z",
     "app_id": 55,
     "app": "Apify",
@@ -1349,54 +1398,5 @@
     "app": "Help Scout",
     "kind": "servers",
     "message": "registry servers 18 → 17 (-1)"
-  },
-  {
-    "ts": "2026-12-14T14:23:40Z",
-    "app_id": 52,
-    "app": "SE Ranking",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-12-14T14:23:40Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 20,641 → 20,753 (+112)"
-  },
-  {
-    "ts": "2026-12-14T14:23:40Z",
-    "app_id": 84,
-    "app": "Paygent Connect",
-    "kind": "site",
-    "message": "site came up"
-  },
-  {
-    "ts": "2026-12-13T21:49:38Z",
-    "app_id": 41,
-    "app": "Shopify",
-    "kind": "servers",
-    "message": "registry servers 24 → 23 (-1)"
-  },
-  {
-    "ts": "2026-12-13T21:49:38Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 20,536 → 20,641 (+105)"
-  },
-  {
-    "ts": "2026-12-13T21:49:38Z",
-    "app_id": 79,
-    "app": "Smartsheet",
-    "kind": "site",
-    "message": "site came up"
-  },
-  {
-    "ts": "2026-12-13T21:49:38Z",
-    "app_id": 84,
-    "app": "Paygent Connect",
-    "kind": "site",
-    "message": "site went down"
   }
 ]
