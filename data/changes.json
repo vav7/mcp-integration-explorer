@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-30T06:41:47Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 23,080 → 23,128 (+48)"
+  },
+  {
+    "ts": "2026-12-30T06:41:47Z",
+    "app_id": 82,
+    "app": "Plaid",
+    "kind": "servers",
+    "message": "registry servers 3 → 4 (+1)"
+  },
+  {
+    "ts": "2026-12-30T06:41:47Z",
+    "app_id": 99,
+    "app": "YouTube Transcript",
+    "kind": "servers",
+    "message": "registry servers 45 → 46 (+1)"
+  },
+  {
     "ts": "2026-12-29T20:04:46Z",
     "app_id": 42,
     "app": "WooCommerce",
@@ -1377,26 +1398,5 @@
     "app": "Mermaid CLI",
     "kind": "servers",
     "message": "registry servers 10 → 11 (+1)"
-  },
-  {
-    "ts": "2026-12-15T14:02:52Z",
-    "app_id": 99,
-    "app": "YouTube Transcript",
-    "kind": "servers",
-    "message": "registry servers 41 → 43 (+2)"
-  },
-  {
-    "ts": "2026-12-14T14:23:40Z",
-    "app_id": 14,
-    "app": "Front",
-    "kind": "servers",
-    "message": "registry servers 6 → 5 (-1)"
-  },
-  {
-    "ts": "2026-12-14T14:23:40Z",
-    "app_id": 18,
-    "app": "Help Scout",
-    "kind": "servers",
-    "message": "registry servers 18 → 17 (-1)"
   }
 ]
