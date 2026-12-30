@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-30T19:40:08Z",
+    "app_id": 18,
+    "app": "Help Scout",
+    "kind": "servers",
+    "message": "registry servers 25 → 24 (-1)"
+  },
+  {
+    "ts": "2026-12-30T19:40:08Z",
+    "app_id": 27,
+    "app": "Telegram",
+    "kind": "servers",
+    "message": "registry servers 23 → 25 (+2)"
+  },
+  {
+    "ts": "2026-12-30T19:40:08Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 23,128 → 23,215 (+87)"
+  },
+  {
+    "ts": "2026-12-30T19:40:08Z",
+    "app_id": 86,
+    "app": "QuickBooks",
+    "kind": "servers",
+    "message": "registry servers 15 → 16 (+1)"
+  },
+  {
+    "ts": "2026-12-30T19:40:08Z",
+    "app_id": 87,
+    "app": "Xero",
+    "kind": "servers",
+    "message": "registry servers 14 → 15 (+1)"
+  },
+  {
     "ts": "2026-12-30T06:41:47Z",
     "app_id": 55,
     "app": "Apify",
@@ -1363,40 +1398,5 @@
     "app": "Firecrawl",
     "kind": "tools",
     "message": "live tools 43 → 44"
-  },
-  {
-    "ts": "2026-12-15T14:02:52Z",
-    "app_id": 64,
-    "app": "Cloudflare",
-    "kind": "stars",
-    "message": "repo ★ 4,533 → 4,539 (+6)"
-  },
-  {
-    "ts": "2026-12-15T14:02:52Z",
-    "app_id": 80,
-    "app": "Harvest",
-    "kind": "tools",
-    "message": "live tools 6 → 7"
-  },
-  {
-    "ts": "2026-12-15T14:02:52Z",
-    "app_id": 86,
-    "app": "QuickBooks",
-    "kind": "servers",
-    "message": "registry servers 15 → 16 (+1)"
-  },
-  {
-    "ts": "2026-12-15T14:02:52Z",
-    "app_id": 98,
-    "app": "Mermaid CLI",
-    "kind": "status",
-    "message": "MCP status community → vendor_official"
-  },
-  {
-    "ts": "2026-12-15T14:02:52Z",
-    "app_id": 98,
-    "app": "Mermaid CLI",
-    "kind": "servers",
-    "message": "registry servers 10 → 11 (+1)"
   }
 ]
