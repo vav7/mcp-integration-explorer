@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2027-01-01T19:57:58Z",
+    "app_id": 31,
+    "app": "Google Ads",
+    "kind": "servers",
+    "message": "registry servers 31 → 34 (+3)"
+  },
+  {
+    "ts": "2027-01-01T19:57:58Z",
+    "app_id": 33,
+    "app": "LinkedIn Ads",
+    "kind": "servers",
+    "message": "registry servers 28 → 29 (+1)"
+  },
+  {
+    "ts": "2027-01-01T19:57:58Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 23,412 → 23,480 (+68)"
+  },
+  {
+    "ts": "2027-01-01T19:57:58Z",
+    "app_id": 100,
+    "app": "Grain",
+    "kind": "servers",
+    "message": "registry servers 6 → 5 (-1)"
+  },
+  {
     "ts": "2027-01-01T07:05:41Z",
     "app_id": 32,
     "app": "Meta Ads",
@@ -1370,33 +1398,5 @@
     "app": "Zendesk",
     "kind": "servers",
     "message": "registry servers 5 → 6 (+1)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 11,
-    "app": "Zendesk",
-    "kind": "stars",
-    "message": "repo ★ 16 → 0 (-16)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 26,
-    "app": "Discord",
-    "kind": "servers",
-    "message": "registry servers 15 → 14 (-1)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 33,
-    "app": "LinkedIn Ads",
-    "kind": "servers",
-    "message": "registry servers 30 → 31 (+1)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 34,
-    "app": "GoHighLevel",
-    "kind": "site",
-    "message": "site went down"
   }
 ]
