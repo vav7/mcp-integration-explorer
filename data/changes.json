@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2027-01-01T07:05:41Z",
+    "app_id": 32,
+    "app": "Meta Ads",
+    "kind": "servers",
+    "message": "registry servers 15 → 16 (+1)"
+  },
+  {
+    "ts": "2027-01-01T07:05:41Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 27 → 28 (+1)"
+  },
+  {
+    "ts": "2027-01-01T07:05:41Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 23,378 → 23,412 (+34)"
+  },
+  {
     "ts": "2026-12-31T19:57:20Z",
     "app_id": 27,
     "app": "Telegram",
@@ -1377,26 +1398,5 @@
     "app": "GoHighLevel",
     "kind": "site",
     "message": "site went down"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 39,
-    "app": "Threads (Meta)",
-    "kind": "servers",
-    "message": "registry servers 23 → 22 (-1)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 52,
-    "app": "SE Ranking",
-    "kind": "servers",
-    "message": "registry servers 8 → 7 (-1)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 55,
-    "app": "Apify",
-    "kind": "stars",
-    "message": "repo ★ 20,937 → 21,066 (+129)"
   }
 ]
