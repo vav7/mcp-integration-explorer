@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2027-01-02T06:36:50Z",
+    "app_id": 39,
+    "app": "Threads (Meta)",
+    "kind": "servers",
+    "message": "registry servers 28 → 29 (+1)"
+  },
+  {
+    "ts": "2027-01-02T06:36:50Z",
+    "app_id": 55,
+    "app": "Apify",
+    "kind": "stars",
+    "message": "repo ★ 23,480 → 23,542 (+62)"
+  },
+  {
     "ts": "2027-01-01T19:57:58Z",
     "app_id": 31,
     "app": "Google Ads",
@@ -1384,19 +1398,5 @@
     "app": "Harvest",
     "kind": "tools",
     "message": "live tools 7 → 3"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 3,
-    "app": "Pipedrive",
-    "kind": "servers",
-    "message": "registry servers 7 → 8 (+1)"
-  },
-  {
-    "ts": "2026-12-16T08:40:25Z",
-    "app_id": 11,
-    "app": "Zendesk",
-    "kind": "servers",
-    "message": "registry servers 5 → 6 (+1)"
   }
 ]
